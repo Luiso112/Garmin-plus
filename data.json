@@ -1,7 +1,7 @@
 {
   "usuario": "Luis B.",
-  "ultima_actualizacion": "2026-11-28 17:50:48",
-  "semana_actual": "2026-W48",
+  "ultima_actualizacion": "2026-12-04 07:29:11",
+  "semana_actual": "2026-W49",
   "fuentes_metricas": {
     "sueno": {
       "dispositivo": "Amazfit Helio Strap (Fusión Dual)",
@@ -70,7 +70,7 @@
     "carga_aguda": "Equilibrada (Semana en curso)",
     "historial_reciente": "Trabajo consistente (11 sesiones esta semana)"
   },
-  "active_intelligence": "Semana en curso (2026-W48) con 53.741 pasos acumulados. con enfoque en recuperación activa y descanso regenerativo. Tu FC de reposo media semanal se sitúa en 47 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 6.2h/noche ha sostenido tu VFC promedio en 49 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
+  "active_intelligence": "Semana en curso (2026-W49) con 53.741 pasos acumulados. con enfoque en recuperación activa y descanso regenerativo. Tu FC de reposo media semanal se sitúa en 47 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 6.2h/noche ha sostenido tu VFC promedio en 49 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
   "body_battery": {
     "actual": 63,
     "cargado": 56,
@@ -451,7 +451,7 @@
   },
   "curva_fc_dias": {
     "hoy": {
-      "fecha": "2026-11-28",
+      "fecha": "2026-12-04",
       "puntos": [
         {
           "hora": "10:28",
@@ -701,20 +701,20 @@
       }
     },
     "ayer": {
-      "fecha": "2026-11-27",
+      "fecha": "2026-12-03",
       "puntos": [],
       "stats": {}
     }
   },
   "actividades": [
     {
-      "fecha": "2026-11-17",
+      "fecha": "2026-12-01",
       "nombre": "Ciclismo en sala",
-      "duracion": "50m 5s",
+      "duracion": "55m 41s",
       "distancia": "-",
-      "fc_media_max": "129.0 (Máx 177.0)",
-      "hr_recovery": "-5 ppm (⚠️)",
-      "calorias": 378,
+      "fc_media_max": "133.0 (Máx 172.0)",
+      "hr_recovery": "-24 ppm (🟡)",
+      "calorias": 381,
       "has_gps": false,
       "gps": null
     },
@@ -4691,6 +4691,139 @@
         }
       ],
       "actividades": []
+    },
+    {
+      "semana": "2026-W49",
+      "pasos": 0,
+      "sueno": 0.0,
+      "rhr": 72,
+      "vo2": 35.0,
+      "hrv": 50,
+      "estres": 56,
+      "dias": [],
+      "actividades": [
+        {
+          "fecha": "2026-12-01",
+          "nombre": "Ciclismo en sala",
+          "duracion": "55m 41s",
+          "distancia": "-",
+          "fc_media_max": "133.0 (Máx 172.0)",
+          "hr_recovery": "-24 ppm (🟡)",
+          "calorias": 381,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-07",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "90 (108) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 27,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-08",
+          "nombre": "Entrenamiento de Fuerza (Connect)",
+          "duracion": "44 min",
+          "distancia": "-",
+          "fc_media_max": "129 (150) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 296,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-08",
+          "nombre": "Other (Amazfit)",
+          "duracion": "6 min",
+          "distancia": "-",
+          "fc_media_max": "102 (123) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 45,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-15",
+          "nombre": "Entrenamiento de Fuerza (Connect)",
+          "duracion": "1h 11m",
+          "distancia": "-",
+          "fc_media_max": "111 (145) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 276,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-15",
+          "nombre": "Other (Amazfit)",
+          "duracion": "11 min",
+          "distancia": "-",
+          "fc_media_max": "100 (130) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 83,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-17",
+          "nombre": "Ciclismo (Connect)",
+          "duracion": "50 min",
+          "distancia": "-",
+          "fc_media_max": "126 (164) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 302,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-17",
+          "nombre": "Other (Amazfit)",
+          "duracion": "6 min",
+          "distancia": "-",
+          "fc_media_max": "92 (117) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 37,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-18",
+          "nombre": "Other (Amazfit)",
+          "duracion": "40 min",
+          "distancia": "-",
+          "fc_media_max": "101 (139) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 292,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-21",
+          "nombre": "Other (Amazfit)",
+          "duracion": "11 min",
+          "distancia": "-",
+          "fc_media_max": "93 (106) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 68,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-26",
+          "nombre": "Other (Amazfit)",
+          "duracion": "6 min",
+          "distancia": "-",
+          "fc_media_max": "100 (118) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 44,
+          "has_gps": false,
+          "gps": null
+        }
+      ]
     }
   ],
   "semanas_detalle": {
@@ -7748,6 +7881,139 @@
         }
       ],
       "actividades": []
+    },
+    "2026-W49": {
+      "semana": "2026-W49",
+      "pasos": 0,
+      "sueno": 0.0,
+      "rhr": 72,
+      "vo2": 35.0,
+      "hrv": 50,
+      "estres": 56,
+      "dias": [],
+      "actividades": [
+        {
+          "fecha": "2026-12-01",
+          "nombre": "Ciclismo en sala",
+          "duracion": "55m 41s",
+          "distancia": "-",
+          "fc_media_max": "133.0 (Máx 172.0)",
+          "hr_recovery": "-24 ppm (🟡)",
+          "calorias": 381,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-07",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "90 (108) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 27,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-08",
+          "nombre": "Entrenamiento de Fuerza (Connect)",
+          "duracion": "44 min",
+          "distancia": "-",
+          "fc_media_max": "129 (150) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 296,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-08",
+          "nombre": "Other (Amazfit)",
+          "duracion": "6 min",
+          "distancia": "-",
+          "fc_media_max": "102 (123) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 45,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-15",
+          "nombre": "Entrenamiento de Fuerza (Connect)",
+          "duracion": "1h 11m",
+          "distancia": "-",
+          "fc_media_max": "111 (145) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 276,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-15",
+          "nombre": "Other (Amazfit)",
+          "duracion": "11 min",
+          "distancia": "-",
+          "fc_media_max": "100 (130) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 83,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-17",
+          "nombre": "Ciclismo (Connect)",
+          "duracion": "50 min",
+          "distancia": "-",
+          "fc_media_max": "126 (164) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 302,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-17",
+          "nombre": "Other (Amazfit)",
+          "duracion": "6 min",
+          "distancia": "-",
+          "fc_media_max": "92 (117) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 37,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-18",
+          "nombre": "Other (Amazfit)",
+          "duracion": "40 min",
+          "distancia": "-",
+          "fc_media_max": "101 (139) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 292,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-21",
+          "nombre": "Other (Amazfit)",
+          "duracion": "11 min",
+          "distancia": "-",
+          "fc_media_max": "93 (106) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 68,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-26",
+          "nombre": "Other (Amazfit)",
+          "duracion": "6 min",
+          "distancia": "-",
+          "fc_media_max": "100 (118) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 44,
+          "has_gps": false,
+          "gps": null
+        }
+      ]
     }
   },
   "rutas_gps": {
@@ -9908,12 +10174,12 @@
     }
   ],
   "ai_coach_insights": {
-    "fecha": "2026-11-22",
+    "fecha": "2026-11-29",
     "modelo": "agy → Gemini Pro (plan)",
-    "texto": "🟢 **Veredicto:** Estado de asimilación óptimo y descanso pleno, pero en desentrenamiento aeróbico agudo.\n\n* **Carga:** ACWR en 0.0 (desentrenamiento); has mantenido fuerza y movilidad, pero falta impacto cardiovascular específico.\n* **HRV y Sueño:** HRV (55 ms), RHR (45 bpm) y sueño (88) excelentes, con estrés bajo (20) y fatiga mínima. Fisiológicamente estás fresco y listo para asimilar trabajo.\n* **Diario personal:** Sin registros esta semana para contrastar sensaciones subjetivas.\n\n**Recomendación (próximos 7 días):**\nReactiva la carga aeróbica de forma progresiva con **3 salidas de carrera/caco (caminar-correr) en montaña o terreno suave**:\n- 2 sesiones de 35-40 min en Z2 estricta (puedes hablar sin ahogo).\n- 1 sesión de 50 min en Z2 metiendo los últimos 10 min en Z3 baja o cambios de ritmo suaves en subida.\n- Mantén 2 días de fuerza para proteger articulaciones a tus 61 años."
+    "texto": "🟢 **Estado: Recuperado y asimilado, pero en desentrenamiento cardiovascular.**\n\n* **Carga, HRV y Sueño:** Tu descanso es sobresaliente (sueño 86, RHR 44, estrés 20), lo que mantiene la fatiga a cero pese a una HRV basal baja (24 ms). Sin embargo, tu ACWR está en 0.0 sin minutos de intensidad registrados: mantienes actividad neuromuscular y de fuerza, pero el estímulo aeróbico específico de carrera/montaña ha sido nulo.  \n* **Diario personal:** Sin registros esta semana; no hay datos subjetivos para contrastar.\n\n* **Recomendación para los próximos 7 días:**  \nAprovecha tu frescura para reactivar la base aeróbica sin picos de impacto: realiza **3 salidas de carrera/caco (caminar-correr) en llano o montaña suave de 35-45 min estrictamente en Zona 2** (conversacional, RPE 4-5/10), intercalando 1 día de descanso o fuerza entre cada una para reintroducir carga de forma progresiva y segura."
   },
   "acwr": {
-    "fecha": "2026-11-28",
+    "fecha": "2026-12-04",
     "carga_aguda_min_dia": 0.0,
     "carga_cronica_min_dia": 1,
     "ratio_acwr": 0.0,
