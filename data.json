@@ -1,6 +1,6 @@
 {
   "usuario": "Luis B.",
-  "ultima_actualizacion": "2026-12-23 08:14:04",
+  "ultima_actualizacion": "2026-12-23 08:26:26",
   "semana_actual": "2026-W52",
   "fuentes_metricas": {
     "sueno": {
@@ -47,17 +47,17 @@
     },
     "apple_watch": {
       "nombre": "Apple Watch / HealthKit",
-      "estado": "Sincronizado vía Health Export Kit (56 entrenos · 15195.2 kcal)",
+      "estado": "Sincronizado vía Health Export Kit (56 entrenos · 15196.2 kcal)",
       "bateria": 85,
       "rol": "Temperatura de muñeca, SpO2 & Métricas de Salud",
       "modo": "Exportación Local Segura On-Device",
       "detalle": {
-        "archivo": "health-export-json-2026-12-16-0812_to_2026-12-23-0812.json",
+        "archivo": "health-export-json-2026-12-16-0825_to_2026-12-23-0825.json",
         "periodo": "2026-12-16 a 2026-12-23",
         "entrenamientos_registrados": 56,
-        "calorias_activas": 15195.2,
-        "pasos_registrados": 272285,
-        "hrv_media_sdnn": 57
+        "calorias_activas": 15196.2,
+        "pasos_registrados": 272333,
+        "hrv_media_sdnn": 58
       }
     }
   },
@@ -70,7 +70,7 @@
     "carga_aguda": "Equilibrada (Semana en curso)",
     "historial_reciente": "Trabajo consistente (29 sesiones esta semana)"
   },
-  "active_intelligence": "Semana en curso (2026-W52) con 64.476 pasos acumulados. con enfoque en recuperación activa y descanso regenerativo. Tu FC de reposo media semanal se sitúa en 23 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 5.8h/noche ha sostenido tu VFC promedio en 58 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
+  "active_intelligence": "Semana en curso (2026-W52) con 64.524 pasos acumulados. con enfoque en recuperación activa y descanso regenerativo. Tu FC de reposo media semanal se sitúa en 23 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 5.8h/noche ha sostenido tu VFC promedio en 58 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
   "body_battery": {
     "actual": 74,
     "cargado": 67,
@@ -129,9 +129,9 @@
       "rem": "1h 05m",
       "ligero": "3h 52m"
     },
-    "pasos": 858,
+    "pasos": 906,
     "meta_pasos": 8000,
-    "pasos_semana": 64476,
+    "pasos_semana": 64524,
     "estres": 20,
     "vo2max": 35.0,
     "min_intensidad": 0,
@@ -1028,18 +1028,18 @@
     }
   ],
   "apple_health": {
-    "archivo_fuente": "health-export-json-2026-12-16-0812_to_2026-12-23-0812.json",
+    "archivo_fuente": "health-export-json-2026-12-16-0825_to_2026-12-23-0825.json",
     "rango": {
-      "inicio": "2026-12-16T07:12:58Z",
-      "fin": "2026-12-23T07:12:58Z",
-      "exportado": "2026-12-23T07:13:04Z"
+      "inicio": "2026-12-16T07:25:37Z",
+      "fin": "2026-12-23T07:25:37Z",
+      "exportado": "2026-12-23T07:25:43Z"
     },
     "totales_semana": {
-      "calorias_activas_kcal": 15195.2,
-      "pasos_registrados": 272285,
+      "calorias_activas_kcal": 15196.2,
+      "pasos_registrados": 272333,
       "sesiones_entrenamiento": 56,
       "sesiones_sueno": 45,
-      "hrv_media_sdnn_ms": 57
+      "hrv_media_sdnn_ms": 58
     },
     "entrenamientos": [
       {
@@ -2183,10 +2183,10 @@
         "workoutCount": 3
       },
       {
-        "activeEnergyKcal": 34,
+        "activeEnergyKcal": 35,
         "date": "2026-12-23",
-        "distanceKm": 0.35,
-        "steps": 858,
+        "distanceKm": 0.38,
+        "steps": 906,
         "workoutCount": 0
       }
     ]
@@ -2428,7 +2428,7 @@
     },
     {
       "fecha": "2026-12-23",
-      "pasos": 858,
+      "pasos": 906,
       "sueno": 6.0,
       "sueno_score": 88,
       "rhr": 46,
@@ -3967,7 +3967,7 @@
     },
     {
       "semana": "2026-W52",
-      "pasos": 13097,
+      "pasos": 13145,
       "sueno": 6.1,
       "rhr": 46,
       "vo2": 35.0,
@@ -4028,7 +4028,7 @@
         },
         {
           "fecha": "2026-12-23",
-          "pasos": 858,
+          "pasos": 906,
           "sueno": 6.0,
           "sueno_score": 88,
           "rhr": 46,
@@ -7706,7 +7706,7 @@
     },
     "2026-W52": {
       "semana": "2026-W52",
-      "pasos": 13097,
+      "pasos": 13145,
       "sueno": 6.1,
       "rhr": 46,
       "vo2": 35.0,
@@ -7767,7 +7767,7 @@
         },
         {
           "fecha": "2026-12-23",
-          "pasos": 858,
+          "pasos": 906,
           "sueno": 6.0,
           "sueno_score": 88,
           "rhr": 46,
@@ -9900,7 +9900,7 @@
       "titulo": "Objetivo Semanal de Pasos",
       "subtitulo": "Volumen Aeróbico Base",
       "descripcion": "Mantener al menos 50.000 pasos semanales para optimizar la sensibilidad a la insulina y el gasto energético basal.",
-      "progreso": 64476,
+      "progreso": 64524,
       "meta": 50000,
       "unidad": "pasos",
       "estado": "¡SUPERADO! 🔥 (129%)",
