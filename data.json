@@ -1,7 +1,7 @@
 {
   "usuario": "Luis B.",
-  "ultima_actualizacion": "2026-12-20 10:03:35",
-  "semana_actual": "2026-W51",
+  "ultima_actualizacion": "2026-12-23 08:14:04",
+  "semana_actual": "2026-W52",
   "fuentes_metricas": {
     "sueno": {
       "dispositivo": "Amazfit Helio Strap (Fusión Dual)",
@@ -47,16 +47,16 @@
     },
     "apple_watch": {
       "nombre": "Apple Watch / HealthKit",
-      "estado": "Sincronizado vía Health Export Kit (51 entrenos · 13920.0 kcal)",
+      "estado": "Sincronizado vía Health Export Kit (56 entrenos · 15195.2 kcal)",
       "bateria": 85,
       "rol": "Temperatura de muñeca, SpO2 & Métricas de Salud",
       "modo": "Exportación Local Segura On-Device",
       "detalle": {
-        "archivo": "health-export-json-2026-12-13-1002_to_2026-12-20-1002.json",
-        "periodo": "2026-12-13 a 2026-12-20",
-        "entrenamientos_registrados": 51,
-        "calorias_activas": 13920.0,
-        "pasos_registrados": 256887,
+        "archivo": "health-export-json-2026-12-16-0812_to_2026-12-23-0812.json",
+        "periodo": "2026-12-16 a 2026-12-23",
+        "entrenamientos_registrados": 56,
+        "calorias_activas": 15195.2,
+        "pasos_registrados": 272285,
         "hrv_media_sdnn": 57
       }
     }
@@ -64,21 +64,21 @@
   "disposicion_rendimiento": {
     "score": 86,
     "nivel": "ÓPTIMA",
-    "hrv_status": "Equilibrada (62 ms)",
+    "hrv_status": "Equilibrada (57 ms)",
     "recuperacion_horas": 0,
-    "sueno_calidad": "Reparador (7.5h)",
+    "sueno_calidad": "Reparador (6.0h)",
     "carga_aguda": "Equilibrada (Semana en curso)",
-    "historial_reciente": "Trabajo consistente (26 sesiones esta semana)"
+    "historial_reciente": "Trabajo consistente (29 sesiones esta semana)"
   },
-  "active_intelligence": "Semana en curso (2026-W51) con 69.075 pasos acumulados. con enfoque en recuperación activa y descanso regenerativo. Tu FC de reposo media semanal se sitúa en 47 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 5.4h/noche ha sostenido tu VFC promedio en 59 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
+  "active_intelligence": "Semana en curso (2026-W52) con 64.476 pasos acumulados. con enfoque en recuperación activa y descanso regenerativo. Tu FC de reposo media semanal se sitúa en 23 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 5.8h/noche ha sostenido tu VFC promedio en 58 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
   "body_battery": {
-    "actual": 76,
-    "cargado": 69,
+    "actual": 74,
+    "cargado": 67,
     "drenado": 18,
-    "max": 94,
+    "max": 92,
     "min": 25,
-    "descanso_nocturno": "Recuperación (+69 pts)",
-    "momento_pico": "Pico al despertar (94 pts)",
+    "descanso_nocturno": "Recuperación (+67 pts)",
+    "momento_pico": "Pico al despertar (92 pts)",
     "curva_puntos": [
       {
         "hora": "00:00",
@@ -86,26 +86,26 @@
       },
       {
         "hora": "03:00",
-        "valor": 52
+        "valor": 51
       },
       {
         "hora": "06:46",
-        "valor": 94
+        "valor": 92
       },
       {
         "hora": "08:30",
-        "valor": 89
+        "valor": 87
       },
       {
         "hora": "11:00",
-        "valor": 76
+        "valor": 74
       }
     ],
     "factores_impacto": [
       {
         "nombre": "Sueño Nocturno (Amazfit Zepp)",
-        "subtitulo": "7.5h reparador (Score 87)",
-        "impacto": "+69 ↑",
+        "subtitulo": "6.0h reparador (Score 88)",
+        "impacto": "+67 ↑",
         "es_recuperacion": true
       },
       {
@@ -115,23 +115,23 @@
         "es_recuperacion": false
       }
     ],
-    "analisis_clinico": "Recarga nocturna estimada en +69 puntos impulsada por 7.5h de descanso profundo y una VFC de 62 ms. Alcanzaste un pico de 94/100 al despertar, situándote actualmente en 76/100 tras un drenaje de 18 puntos.",
+    "analisis_clinico": "Recarga nocturna estimada en +67 puntos impulsada por 6.0h de descanso profundo y una VFC de 57 ms. Alcanzaste un pico de 92/100 al despertar, situándote actualmente en 74/100 tras un drenaje de 18 puntos.",
     "fuente": "Amazfit Helio Strap (Fusión Bio-Energía)"
   },
   "metricas_clave": {
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-23",
     "rhr": 46,
-    "hrv": 62,
-    "sueno_horas": 7.5,
-    "sueno_score": 87,
+    "hrv": 57,
+    "sueno_horas": 6.0,
+    "sueno_score": 88,
     "sueno_fases": {
-      "profundo": "1h 11m",
-      "rem": "2h 05m",
-      "ligero": "4h 11m"
+      "profundo": "1h 02m",
+      "rem": "1h 05m",
+      "ligero": "3h 52m"
     },
-    "pasos": 186,
+    "pasos": 858,
     "meta_pasos": 8000,
-    "pasos_semana": 69075,
+    "pasos_semana": 64476,
     "estres": 20,
     "vo2max": 35.0,
     "min_intensidad": 0,
@@ -151,8 +151,8 @@
   },
   "morning_report": {
     "saludo": "¡Buenos días, Luis!",
-    "resumen_descanso": "Tu sueño ha sido reparador (7.5h) con un Body Battery al 76% de energía.",
-    "estado_vfc": "VFC nocturna equilibrada en 62 ms dentro de tu rango basal habitual.",
+    "resumen_descanso": "Tu sueño ha sido reparador (6.0h) con un Body Battery al 74% de energía.",
+    "estado_vfc": "VFC nocturna equilibrada en 57 ms dentro de tu rango basal habitual.",
     "prediccion_dia": "Disposición para el rendimiento: ÓPTIMA. Recomendado mantener caminata o entrenamiento aeróbico.",
     "tiempo_recuperacion_restante": "0 horas (Recuperación completa)",
     "clima_sugerido": "Condiciones favorables para actividad al aire libre"
@@ -451,7 +451,7 @@
   },
   "curva_fc_dias": {
     "hoy": {
-      "fecha": "2026-12-20",
+      "fecha": "2026-12-23",
       "puntos": [
         {
           "hora": "10:28",
@@ -701,7 +701,7 @@
       }
     },
     "ayer": {
-      "fecha": "2026-12-19",
+      "fecha": "2026-12-22",
       "puntos": [],
       "stats": {}
     }
@@ -992,20 +992,53 @@
       "calorias": 142,
       "has_gps": false,
       "gps": null
+    },
+    {
+      "fecha": "2026-12-20",
+      "nombre": "Other (Amazfit)",
+      "duracion": "9 min",
+      "distancia": "-",
+      "fc_media_max": "88 (131) ppm",
+      "hr_recovery": "-35 ppm en 1 min",
+      "calorias": 32,
+      "has_gps": false,
+      "gps": null
+    },
+    {
+      "fecha": "2026-12-22",
+      "nombre": "Ciclismo (Amazfit)",
+      "duracion": "53 min",
+      "distancia": "-",
+      "fc_media_max": "125 (167) ppm",
+      "hr_recovery": "-35 ppm en 1 min",
+      "calorias": 538,
+      "has_gps": false,
+      "gps": null
+    },
+    {
+      "fecha": "2026-12-22",
+      "nombre": "Other (Amazfit)",
+      "duracion": "35 min",
+      "distancia": "-",
+      "fc_media_max": "103 (130) ppm",
+      "hr_recovery": "-35 ppm en 1 min",
+      "calorias": 261,
+      "has_gps": false,
+      "gps": null
     }
   ],
   "apple_health": {
-    "archivo_fuente": "health-export-json-2026-12-13-1002_to_2026-12-20-1002.json",
+    "archivo_fuente": "health-export-json-2026-12-16-0812_to_2026-12-23-0812.json",
     "rango": {
-      "inicio": "2026-12-13T09:02:50Z",
-      "fin": "2026-12-20T09:02:50Z",
-      "exportado": "2026-12-20T09:02:57Z"
+      "inicio": "2026-12-16T07:12:58Z",
+      "fin": "2026-12-23T07:12:58Z",
+      "exportado": "2026-12-23T07:13:04Z"
     },
     "totales_semana": {
-      "calorias_activas_kcal": 13920.0,
-      "pasos_registrados": 256887,
-      "sesiones_entrenamiento": 51,
-      "sesiones_sueno": 42,
+      "calorias_activas_kcal": 15195.2,
+      "pasos_registrados": 272285,
+      "sesiones_entrenamiento": 56,
+      "sesiones_sueno": 45,
       "hrv_media_sdnn_ms": 57
     },
     "entrenamientos": [
@@ -1671,6 +1704,71 @@
         "fc_media": 94,
         "fc_max": 132,
         "origen": "Zepp"
+      },
+      {
+        "fecha": "2026-12-20",
+        "nombre": "Other (Amazfit)",
+        "tipo": "Other",
+        "inicio": "2026-12-20 13:50:18",
+        "fin": "12-20 14:00:14",
+        "duracion": "9 min",
+        "duracion_segundos": 596,
+        "calorias": 32,
+        "fc_media": 88,
+        "fc_max": 131,
+        "origen": "Zepp"
+      },
+      {
+        "fecha": "2026-12-20",
+        "nombre": "Other (Amazfit)",
+        "tipo": "Other",
+        "inicio": "2026-12-20 18:37:02",
+        "fin": "12-20 18:39:06",
+        "duracion": "2 min",
+        "duracion_segundos": 124,
+        "calorias": 9,
+        "fc_media": 88,
+        "fc_max": 113,
+        "origen": "Zepp"
+      },
+      {
+        "fecha": "2026-12-22",
+        "nombre": "Ciclismo (Amazfit)",
+        "tipo": "Cycling",
+        "inicio": "2026-12-22 19:41:57",
+        "fin": "12-22 20:35:15",
+        "duracion": "53 min",
+        "duracion_segundos": 3198,
+        "calorias": 538,
+        "fc_media": 125,
+        "fc_max": 167,
+        "origen": "Zepp"
+      },
+      {
+        "fecha": "2026-12-22",
+        "nombre": "Other (Amazfit)",
+        "tipo": "Other",
+        "inicio": "2026-12-22 20:35:30",
+        "fin": "12-22 21:10:36",
+        "duracion": "35 min",
+        "duracion_segundos": 2106,
+        "calorias": 261,
+        "fc_media": 103,
+        "fc_max": 130,
+        "origen": "Zepp"
+      },
+      {
+        "fecha": "2026-12-22",
+        "nombre": "Other (Amazfit)",
+        "tipo": "Other",
+        "inicio": "2026-12-22 21:55:20",
+        "fin": "12-22 21:59:01",
+        "duracion": "3 min",
+        "duracion_segundos": 221,
+        "calorias": 20,
+        "fc_media": 88,
+        "fc_max": 104,
+        "origen": "Zepp"
       }
     ],
     "desglose_diario": [
@@ -2058,93 +2156,42 @@
         "workoutCount": 1
       },
       {
-        "activeEnergyKcal": 18,
+        "activeEnergyKcal": 217,
         "date": "2026-12-20",
-        "distanceKm": 0.02,
-        "steps": 186,
+        "distanceKm": 0.77,
+        "exerciseMinutes": 11,
+        "flightsClimbed": 1,
+        "steps": 2487,
+        "workoutCount": 2
+      },
+      {
+        "activeEnergyKcal": 283,
+        "date": "2026-12-21",
+        "distanceKm": 2.42,
+        "flightsClimbed": 3,
+        "steps": 5068,
+        "workoutCount": 0
+      },
+      {
+        "activeEnergyKcal": 759.2,
+        "basalEnergyKcal": 107.2,
+        "date": "2026-12-22",
+        "distanceKm": 3.07,
+        "exerciseMinutes": 91,
+        "flightsClimbed": 8,
+        "steps": 7171,
+        "workoutCount": 3
+      },
+      {
+        "activeEnergyKcal": 34,
+        "date": "2026-12-23",
+        "distanceKm": 0.35,
+        "steps": 858,
         "workoutCount": 0
       }
     ]
   },
   "desglose_diario": [
-    {
-      "fecha": "2026-12-11",
-      "pasos": 6306,
-      "sueno": 0.0,
-      "sueno_score": 85,
-      "rhr": 48,
-      "estres": 20,
-      "hrv": 55,
-      "min_intensidad": 0,
-      "sueno_fases": {
-        "profundo": "1h 20m",
-        "rem": "1h 45m",
-        "ligero": "3h 30m"
-      },
-      "fuente_dispositivo": {
-        "dispositivo": "Amazfit Helio Strap",
-        "fuente_tipo": "amazfit",
-        "badge_nombre": "Amazfit Helio",
-        "badge_icono": "activity",
-        "badge_color": "purple",
-        "sueno_fuente": "Amazfit Helio Strap (Zepp)",
-        "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
-        "hrv_fuente": "Amazfit BioTracker (Zepp)",
-        "rhr_fuente": "Amazfit Helio Strap"
-      }
-    },
-    {
-      "fecha": "2026-12-12",
-      "pasos": 8172,
-      "sueno": 6.2,
-      "sueno_score": 88,
-      "rhr": 47,
-      "estres": 20,
-      "hrv": 58,
-      "min_intensidad": 0,
-      "sueno_fases": {
-        "profundo": "0h 50m",
-        "rem": "1h 51m",
-        "ligero": "3h 28m"
-      },
-      "fuente_dispositivo": {
-        "dispositivo": "Amazfit Helio Strap",
-        "fuente_tipo": "amazfit",
-        "badge_nombre": "Amazfit Helio",
-        "badge_icono": "activity",
-        "badge_color": "purple",
-        "sueno_fuente": "Amazfit Helio Strap (Zepp)",
-        "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
-        "hrv_fuente": "Amazfit BioTracker (Zepp)",
-        "rhr_fuente": "Amazfit Helio Strap"
-      }
-    },
-    {
-      "fecha": "2026-12-13",
-      "pasos": 5519,
-      "sueno": 8.1,
-      "sueno_score": 87,
-      "rhr": 46,
-      "estres": 20,
-      "hrv": 60,
-      "min_intensidad": 0,
-      "sueno_fases": {
-        "profundo": "1h 51m",
-        "rem": "1h 37m",
-        "ligero": "4h 38m"
-      },
-      "fuente_dispositivo": {
-        "dispositivo": "Amazfit Helio Strap",
-        "fuente_tipo": "amazfit",
-        "badge_nombre": "Amazfit Helio",
-        "badge_icono": "activity",
-        "badge_color": "purple",
-        "sueno_fuente": "Amazfit Helio Strap (Zepp)",
-        "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
-        "hrv_fuente": "Amazfit BioTracker (Zepp)",
-        "rhr_fuente": "Amazfit Helio Strap"
-      }
-    },
     {
       "fecha": "2026-12-14",
       "pasos": 8347,
@@ -2176,7 +2223,7 @@
       "pasos": 9613,
       "sueno": 6.6,
       "sueno_score": 85,
-      "rhr": 46,
+      "rhr": 0,
       "estres": 20,
       "hrv": 67,
       "min_intensidad": 0,
@@ -2202,7 +2249,7 @@
       "pasos": 5511,
       "sueno": 6.2,
       "sueno_score": 88,
-      "rhr": 45,
+      "rhr": 0,
       "estres": 20,
       "hrv": 58,
       "min_intensidad": 0,
@@ -2228,7 +2275,7 @@
       "pasos": 8249,
       "sueno": 6.3,
       "sueno_score": 86,
-      "rhr": 48,
+      "rhr": 0,
       "estres": 20,
       "hrv": 66,
       "min_intensidad": 0,
@@ -2254,7 +2301,7 @@
       "pasos": 5880,
       "sueno": 0.0,
       "sueno_score": 85,
-      "rhr": 48,
+      "rhr": 0,
       "estres": 20,
       "hrv": 55,
       "min_intensidad": 0,
@@ -2280,7 +2327,7 @@
       "pasos": 11292,
       "sueno": 7.3,
       "sueno_score": 84,
-      "rhr": 48,
+      "rhr": 0,
       "estres": 20,
       "hrv": 55,
       "min_intensidad": 0,
@@ -2303,7 +2350,7 @@
     },
     {
       "fecha": "2026-12-20",
-      "pasos": 186,
+      "pasos": 2487,
       "sueno": 7.5,
       "sueno_score": 87,
       "rhr": 46,
@@ -2326,191 +2373,87 @@
         "hrv_fuente": "Amazfit BioTracker (Zepp)",
         "rhr_fuente": "Amazfit Helio Strap"
       }
+    },
+    {
+      "fecha": "2026-12-21",
+      "pasos": 5068,
+      "sueno": 6.1,
+      "sueno_score": 89,
+      "rhr": 46,
+      "estres": 20,
+      "hrv": 49,
+      "min_intensidad": 0,
+      "sueno_fases": {
+        "profundo": "1h 13m",
+        "rem": "1h 29m",
+        "ligero": "3h 22m"
+      },
+      "fuente_dispositivo": {
+        "dispositivo": "Amazfit Helio Strap",
+        "fuente_tipo": "amazfit",
+        "badge_nombre": "Amazfit Helio",
+        "badge_icono": "activity",
+        "badge_color": "purple",
+        "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+        "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+        "hrv_fuente": "Amazfit BioTracker (Zepp)",
+        "rhr_fuente": "Amazfit Helio Strap"
+      }
+    },
+    {
+      "fecha": "2026-12-22",
+      "pasos": 7171,
+      "sueno": 6.2,
+      "sueno_score": 86,
+      "rhr": 46,
+      "estres": 20,
+      "hrv": 59,
+      "min_intensidad": 0,
+      "sueno_fases": {
+        "profundo": "1h 14m",
+        "rem": "1h 08m",
+        "ligero": "3h 45m"
+      },
+      "fuente_dispositivo": {
+        "dispositivo": "Amazfit Helio Strap",
+        "fuente_tipo": "amazfit",
+        "badge_nombre": "Amazfit Helio",
+        "badge_icono": "activity",
+        "badge_color": "purple",
+        "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+        "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+        "hrv_fuente": "Amazfit BioTracker (Zepp)",
+        "rhr_fuente": "Amazfit Helio Strap"
+      }
+    },
+    {
+      "fecha": "2026-12-23",
+      "pasos": 858,
+      "sueno": 6.0,
+      "sueno_score": 88,
+      "rhr": 46,
+      "estres": 20,
+      "hrv": 57,
+      "min_intensidad": 0,
+      "sueno_fases": {
+        "profundo": "1h 02m",
+        "rem": "1h 05m",
+        "ligero": "3h 52m"
+      },
+      "fuente_dispositivo": {
+        "dispositivo": "Amazfit Helio Strap",
+        "fuente_tipo": "amazfit",
+        "badge_nombre": "Amazfit Helio",
+        "badge_icono": "activity",
+        "badge_color": "purple",
+        "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+        "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+        "hrv_fuente": "Amazfit BioTracker (Zepp)",
+        "rhr_fuente": "Amazfit Helio Strap"
+      }
     }
   ],
   "historico_semanas": [
-    {
-      "semana": "2026-W42",
-      "pasos": 54515,
-      "sueno": 6.6,
-      "rhr": 47,
-      "vo2": 37.0,
-      "hrv": 58,
-      "estres": 24,
-      "dias": [
-        {
-          "fecha": "2026-10-12",
-          "pasos": 7273,
-          "sueno": 7.5,
-          "sueno_score": 86,
-          "rhr": 47,
-          "estres": 17,
-          "hrv": 53,
-          "min_intensidad": 162,
-          "fuente_dispositivo": {
-            "dispositivo": "Garmin Fénix 7 Solar",
-            "fuente_tipo": "garmin",
-            "badge_nombre": "Garmin Fénix 7",
-            "badge_icono": "watch",
-            "badge_color": "cyan",
-            "sueno_fuente": "Garmin Fénix 7 Solar",
-            "pasos_fuente": "Garmin Fénix 7 Solar",
-            "hrv_fuente": "Garmin Firstbeat",
-            "rhr_fuente": "Garmin Elevate v4"
-          }
-        },
-        {
-          "fecha": "2026-10-13",
-          "pasos": 6199,
-          "sueno": 7.7,
-          "sueno_score": 87,
-          "rhr": 42,
-          "estres": 20,
-          "hrv": 67,
-          "min_intensidad": 78,
-          "fuente_dispositivo": {
-            "dispositivo": "Garmin Fénix 7 Solar",
-            "fuente_tipo": "garmin",
-            "badge_nombre": "Garmin Fénix 7",
-            "badge_icono": "watch",
-            "badge_color": "cyan",
-            "sueno_fuente": "Garmin Fénix 7 Solar",
-            "pasos_fuente": "Garmin Fénix 7 Solar",
-            "hrv_fuente": "Garmin Firstbeat",
-            "rhr_fuente": "Garmin Elevate v4"
-          }
-        },
-        {
-          "fecha": "2026-10-14",
-          "pasos": 5905,
-          "sueno": 7.0,
-          "sueno_score": 82,
-          "rhr": 45,
-          "estres": 23,
-          "hrv": 62,
-          "min_intensidad": 120,
-          "fuente_dispositivo": {
-            "dispositivo": "Garmin Fénix 7 Solar",
-            "fuente_tipo": "garmin",
-            "badge_nombre": "Garmin Fénix 7",
-            "badge_icono": "watch",
-            "badge_color": "cyan",
-            "sueno_fuente": "Garmin Fénix 7 Solar",
-            "pasos_fuente": "Garmin Fénix 7 Solar",
-            "hrv_fuente": "Garmin Firstbeat",
-            "rhr_fuente": "Garmin Elevate v4"
-          }
-        },
-        {
-          "fecha": "2026-10-15",
-          "pasos": 11216,
-          "sueno": 6.0,
-          "sueno_score": 73,
-          "rhr": 48,
-          "estres": 24,
-          "hrv": 53,
-          "min_intensidad": 144,
-          "fuente_dispositivo": {
-            "dispositivo": "Garmin Fénix 7 Solar",
-            "fuente_tipo": "garmin",
-            "badge_nombre": "Garmin Fénix 7",
-            "badge_icono": "watch",
-            "badge_color": "cyan",
-            "sueno_fuente": "Garmin Fénix 7 Solar",
-            "pasos_fuente": "Garmin Fénix 7 Solar",
-            "hrv_fuente": "Garmin Firstbeat",
-            "rhr_fuente": "Garmin Elevate v4"
-          }
-        },
-        {
-          "fecha": "2026-10-16",
-          "pasos": 8634,
-          "sueno": 7.3,
-          "sueno_score": 79,
-          "rhr": 51,
-          "estres": 28,
-          "hrv": 53,
-          "min_intensidad": 4,
-          "fuente_dispositivo": {
-            "dispositivo": "Garmin Fénix 7 Solar",
-            "fuente_tipo": "garmin",
-            "badge_nombre": "Garmin Fénix 7",
-            "badge_icono": "watch",
-            "badge_color": "cyan",
-            "sueno_fuente": "Garmin Fénix 7 Solar",
-            "pasos_fuente": "Garmin Fénix 7 Solar",
-            "hrv_fuente": "Garmin Firstbeat",
-            "rhr_fuente": "Garmin Elevate v4"
-          }
-        },
-        {
-          "fecha": "2026-10-17",
-          "pasos": 8779,
-          "sueno": 3.6,
-          "sueno_score": 37,
-          "rhr": 50,
-          "estres": 33,
-          "hrv": 64,
-          "min_intensidad": 132,
-          "fuente_dispositivo": {
-            "dispositivo": "Garmin Fénix 7 Solar",
-            "fuente_tipo": "garmin",
-            "badge_nombre": "Garmin Fénix 7",
-            "badge_icono": "watch",
-            "badge_color": "cyan",
-            "sueno_fuente": "Garmin Fénix 7 Solar",
-            "pasos_fuente": "Garmin Fénix 7 Solar",
-            "hrv_fuente": "Garmin Firstbeat",
-            "rhr_fuente": "Garmin Elevate v4"
-          }
-        },
-        {
-          "fecha": "2026-10-18",
-          "pasos": 6509,
-          "sueno": 7.1,
-          "sueno_score": 78,
-          "rhr": 48,
-          "estres": 28,
-          "hrv": 54,
-          "min_intensidad": 49,
-          "fuente_dispositivo": {
-            "dispositivo": "Garmin Fénix 7 Solar",
-            "fuente_tipo": "garmin",
-            "badge_nombre": "Garmin Fénix 7",
-            "badge_icono": "watch",
-            "badge_color": "cyan",
-            "sueno_fuente": "Garmin Fénix 7 Solar",
-            "pasos_fuente": "Garmin Fénix 7 Solar",
-            "hrv_fuente": "Garmin Firstbeat",
-            "rhr_fuente": "Garmin Elevate v4"
-          }
-        }
-      ],
-      "actividades": [
-        {
-          "fecha": "2026-10-13",
-          "nombre": "Ciclismo en sala",
-          "duracion": "49m 6s",
-          "distancia": "-",
-          "fc_media_max": "129.0 (Máx 176.0)",
-          "hr_recovery": "-23 ppm (🟡)",
-          "calorias": 448,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-10-18",
-          "nombre": "Fuerza",
-          "duracion": "42m 26s",
-          "distancia": "-",
-          "fc_media_max": "123.0 (Máx 176.0)",
-          "hr_recovery": "-8 ppm (⚠️)",
-          "calorias": 309,
-          "has_gps": false,
-          "gps": null
-        }
-      ]
-    },
     {
       "semana": "2026-W43",
       "pasos": 172,
@@ -3818,7 +3761,7 @@
     },
     {
       "semana": "2026-W51",
-      "pasos": 49078,
+      "pasos": 51379,
       "sueno": 6.6,
       "rhr": 47,
       "vo2": 35.0,
@@ -3856,7 +3799,7 @@
           "pasos": 9613,
           "sueno": 6.6,
           "sueno_score": 85,
-          "rhr": 46,
+          "rhr": 0,
           "estres": 20,
           "hrv": 67,
           "min_intensidad": 0,
@@ -3882,7 +3825,7 @@
           "pasos": 5511,
           "sueno": 6.2,
           "sueno_score": 88,
-          "rhr": 45,
+          "rhr": 0,
           "estres": 20,
           "hrv": 58,
           "min_intensidad": 0,
@@ -3908,7 +3851,7 @@
           "pasos": 8249,
           "sueno": 6.3,
           "sueno_score": 86,
-          "rhr": 48,
+          "rhr": 0,
           "estres": 20,
           "hrv": 66,
           "min_intensidad": 0,
@@ -3934,7 +3877,7 @@
           "pasos": 5880,
           "sueno": 0.0,
           "sueno_score": 85,
-          "rhr": 48,
+          "rhr": 0,
           "estres": 20,
           "hrv": 55,
           "min_intensidad": 0,
@@ -3960,7 +3903,7 @@
           "pasos": 11292,
           "sueno": 7.3,
           "sueno_score": 84,
-          "rhr": 48,
+          "rhr": 0,
           "estres": 20,
           "hrv": 55,
           "min_intensidad": 0,
@@ -3983,7 +3926,7 @@
         },
         {
           "fecha": "2026-12-20",
-          "pasos": 186,
+          "pasos": 2487,
           "sueno": 7.5,
           "sueno_score": 87,
           "rhr": 46,
@@ -4019,283 +3962,98 @@
           "calorias": 391,
           "has_gps": false,
           "gps": null
-        },
-        {
-          "fecha": "2026-11-07",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "90 (108) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 27,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-08",
-          "nombre": "Entrenamiento de Fuerza (Connect)",
-          "duracion": "44 min",
-          "distancia": "-",
-          "fc_media_max": "129 (150) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 296,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-08",
-          "nombre": "Other (Amazfit)",
-          "duracion": "6 min",
-          "distancia": "-",
-          "fc_media_max": "102 (123) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 45,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-15",
-          "nombre": "Entrenamiento de Fuerza (Connect)",
-          "duracion": "1h 11m",
-          "distancia": "-",
-          "fc_media_max": "111 (145) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 276,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-15",
-          "nombre": "Other (Amazfit)",
-          "duracion": "11 min",
-          "distancia": "-",
-          "fc_media_max": "100 (130) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 83,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-17",
-          "nombre": "Ciclismo (Connect)",
-          "duracion": "50 min",
-          "distancia": "-",
-          "fc_media_max": "126 (164) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 302,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-17",
-          "nombre": "Other (Amazfit)",
-          "duracion": "6 min",
-          "distancia": "-",
-          "fc_media_max": "92 (117) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 37,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-18",
-          "nombre": "Other (Amazfit)",
-          "duracion": "40 min",
-          "distancia": "-",
-          "fc_media_max": "101 (139) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 292,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-21",
-          "nombre": "Other (Amazfit)",
-          "duracion": "11 min",
-          "distancia": "-",
-          "fc_media_max": "93 (106) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 68,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-26",
-          "nombre": "Other (Amazfit)",
-          "duracion": "6 min",
-          "distancia": "-",
-          "fc_media_max": "100 (118) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 44,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-01",
-          "nombre": "Other (Amazfit)",
-          "duracion": "8 min",
-          "distancia": "-",
-          "fc_media_max": "96 (121) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 56,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-01",
-          "nombre": "Ciclismo (Connect)",
-          "duracion": "55 min",
-          "distancia": "-",
-          "fc_media_max": "132 (168) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 297,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-02",
-          "nombre": "Other (Amazfit)",
-          "duracion": "12 min",
-          "distancia": "-",
-          "fc_media_max": "102 (137) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 93,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-03",
-          "nombre": "Other (Amazfit)",
-          "duracion": "15 min",
-          "distancia": "-",
-          "fc_media_max": "107 (127) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 128,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-05",
-          "nombre": "Other (Amazfit)",
-          "duracion": "13 min",
-          "distancia": "-",
-          "fc_media_max": "91 (112) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 36,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-06",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "96 (122) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 34,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-07",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "93 (118) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 34,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-08",
-          "nombre": "Other (Amazfit)",
-          "duracion": "7 min",
-          "distancia": "-",
-          "fc_media_max": "98 (125) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 51,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-11",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "100 (129) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 38,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-13",
-          "nombre": "Entrenamiento de Fuerza (Connect)",
-          "duracion": "1h 27m",
-          "distancia": "-",
-          "fc_media_max": "107 (150) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 269,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-13",
-          "nombre": "Other (Amazfit)",
-          "duracion": "49 min",
-          "distancia": "-",
-          "fc_media_max": "107 (148) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 397,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-14",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "92 (120) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 32,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-15",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "93 (121) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 30,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-17",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "94 (114) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 36,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-18",
-          "nombre": "Other (Amazfit)",
-          "duracion": "31 min",
-          "distancia": "-",
-          "fc_media_max": "96 (129) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 142,
-          "has_gps": false,
-          "gps": null
         }
       ]
+    },
+    {
+      "semana": "2026-W52",
+      "pasos": 13097,
+      "sueno": 6.1,
+      "rhr": 46,
+      "vo2": 35.0,
+      "hrv": 55,
+      "estres": 25,
+      "dias": [
+        {
+          "fecha": "2026-12-21",
+          "pasos": 5068,
+          "sueno": 6.1,
+          "sueno_score": 89,
+          "rhr": 46,
+          "estres": 20,
+          "hrv": 49,
+          "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 13m",
+            "rem": "1h 29m",
+            "ligero": "3h 22m"
+          },
+          "fuente_dispositivo": {
+            "dispositivo": "Amazfit Helio Strap",
+            "fuente_tipo": "amazfit",
+            "badge_nombre": "Amazfit Helio",
+            "badge_icono": "activity",
+            "badge_color": "purple",
+            "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+            "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+            "hrv_fuente": "Amazfit BioTracker (Zepp)",
+            "rhr_fuente": "Amazfit Helio Strap"
+          }
+        },
+        {
+          "fecha": "2026-12-22",
+          "pasos": 7171,
+          "sueno": 6.2,
+          "sueno_score": 86,
+          "rhr": 46,
+          "estres": 20,
+          "hrv": 59,
+          "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 14m",
+            "rem": "1h 08m",
+            "ligero": "3h 45m"
+          },
+          "fuente_dispositivo": {
+            "dispositivo": "Amazfit Helio Strap",
+            "fuente_tipo": "amazfit",
+            "badge_nombre": "Amazfit Helio",
+            "badge_icono": "activity",
+            "badge_color": "purple",
+            "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+            "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+            "hrv_fuente": "Amazfit BioTracker (Zepp)",
+            "rhr_fuente": "Amazfit Helio Strap"
+          }
+        },
+        {
+          "fecha": "2026-12-23",
+          "pasos": 858,
+          "sueno": 6.0,
+          "sueno_score": 88,
+          "rhr": 46,
+          "estres": 20,
+          "hrv": 57,
+          "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 02m",
+            "rem": "1h 05m",
+            "ligero": "3h 52m"
+          },
+          "fuente_dispositivo": {
+            "dispositivo": "Amazfit Helio Strap",
+            "fuente_tipo": "amazfit",
+            "badge_nombre": "Amazfit Helio",
+            "badge_icono": "activity",
+            "badge_color": "purple",
+            "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+            "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+            "hrv_fuente": "Amazfit BioTracker (Zepp)",
+            "rhr_fuente": "Amazfit Helio Strap"
+          }
+        }
+      ],
+      "actividades": []
     }
   ],
   "semanas_detalle": {
@@ -7742,7 +7500,7 @@
     },
     "2026-W51": {
       "semana": "2026-W51",
-      "pasos": 49078,
+      "pasos": 51379,
       "sueno": 6.6,
       "rhr": 47,
       "vo2": 35.0,
@@ -7780,7 +7538,7 @@
           "pasos": 9613,
           "sueno": 6.6,
           "sueno_score": 85,
-          "rhr": 46,
+          "rhr": 0,
           "estres": 20,
           "hrv": 67,
           "min_intensidad": 0,
@@ -7806,7 +7564,7 @@
           "pasos": 5511,
           "sueno": 6.2,
           "sueno_score": 88,
-          "rhr": 45,
+          "rhr": 0,
           "estres": 20,
           "hrv": 58,
           "min_intensidad": 0,
@@ -7832,7 +7590,7 @@
           "pasos": 8249,
           "sueno": 6.3,
           "sueno_score": 86,
-          "rhr": 48,
+          "rhr": 0,
           "estres": 20,
           "hrv": 66,
           "min_intensidad": 0,
@@ -7858,7 +7616,7 @@
           "pasos": 5880,
           "sueno": 0.0,
           "sueno_score": 85,
-          "rhr": 48,
+          "rhr": 0,
           "estres": 20,
           "hrv": 55,
           "min_intensidad": 0,
@@ -7884,7 +7642,7 @@
           "pasos": 11292,
           "sueno": 7.3,
           "sueno_score": 84,
-          "rhr": 48,
+          "rhr": 0,
           "estres": 20,
           "hrv": 55,
           "min_intensidad": 0,
@@ -7907,7 +7665,7 @@
         },
         {
           "fecha": "2026-12-20",
-          "pasos": 186,
+          "pasos": 2487,
           "sueno": 7.5,
           "sueno_score": 87,
           "rhr": 46,
@@ -7943,283 +7701,98 @@
           "calorias": 391,
           "has_gps": false,
           "gps": null
-        },
-        {
-          "fecha": "2026-11-07",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "90 (108) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 27,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-08",
-          "nombre": "Entrenamiento de Fuerza (Connect)",
-          "duracion": "44 min",
-          "distancia": "-",
-          "fc_media_max": "129 (150) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 296,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-08",
-          "nombre": "Other (Amazfit)",
-          "duracion": "6 min",
-          "distancia": "-",
-          "fc_media_max": "102 (123) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 45,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-15",
-          "nombre": "Entrenamiento de Fuerza (Connect)",
-          "duracion": "1h 11m",
-          "distancia": "-",
-          "fc_media_max": "111 (145) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 276,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-15",
-          "nombre": "Other (Amazfit)",
-          "duracion": "11 min",
-          "distancia": "-",
-          "fc_media_max": "100 (130) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 83,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-17",
-          "nombre": "Ciclismo (Connect)",
-          "duracion": "50 min",
-          "distancia": "-",
-          "fc_media_max": "126 (164) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 302,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-17",
-          "nombre": "Other (Amazfit)",
-          "duracion": "6 min",
-          "distancia": "-",
-          "fc_media_max": "92 (117) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 37,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-18",
-          "nombre": "Other (Amazfit)",
-          "duracion": "40 min",
-          "distancia": "-",
-          "fc_media_max": "101 (139) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 292,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-21",
-          "nombre": "Other (Amazfit)",
-          "duracion": "11 min",
-          "distancia": "-",
-          "fc_media_max": "93 (106) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 68,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-11-26",
-          "nombre": "Other (Amazfit)",
-          "duracion": "6 min",
-          "distancia": "-",
-          "fc_media_max": "100 (118) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 44,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-01",
-          "nombre": "Other (Amazfit)",
-          "duracion": "8 min",
-          "distancia": "-",
-          "fc_media_max": "96 (121) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 56,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-01",
-          "nombre": "Ciclismo (Connect)",
-          "duracion": "55 min",
-          "distancia": "-",
-          "fc_media_max": "132 (168) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 297,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-02",
-          "nombre": "Other (Amazfit)",
-          "duracion": "12 min",
-          "distancia": "-",
-          "fc_media_max": "102 (137) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 93,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-03",
-          "nombre": "Other (Amazfit)",
-          "duracion": "15 min",
-          "distancia": "-",
-          "fc_media_max": "107 (127) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 128,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-05",
-          "nombre": "Other (Amazfit)",
-          "duracion": "13 min",
-          "distancia": "-",
-          "fc_media_max": "91 (112) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 36,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-06",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "96 (122) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 34,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-07",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "93 (118) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 34,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-08",
-          "nombre": "Other (Amazfit)",
-          "duracion": "7 min",
-          "distancia": "-",
-          "fc_media_max": "98 (125) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 51,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-11",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "100 (129) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 38,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-13",
-          "nombre": "Entrenamiento de Fuerza (Connect)",
-          "duracion": "1h 27m",
-          "distancia": "-",
-          "fc_media_max": "107 (150) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 269,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-13",
-          "nombre": "Other (Amazfit)",
-          "duracion": "49 min",
-          "distancia": "-",
-          "fc_media_max": "107 (148) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 397,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-14",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "92 (120) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 32,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-15",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "93 (121) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 30,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-17",
-          "nombre": "Other (Amazfit)",
-          "duracion": "5 min",
-          "distancia": "-",
-          "fc_media_max": "94 (114) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 36,
-          "has_gps": false,
-          "gps": null
-        },
-        {
-          "fecha": "2026-12-18",
-          "nombre": "Other (Amazfit)",
-          "duracion": "31 min",
-          "distancia": "-",
-          "fc_media_max": "96 (129) ppm",
-          "hr_recovery": "-35 ppm en 1 min",
-          "calorias": 142,
-          "has_gps": false,
-          "gps": null
         }
       ]
+    },
+    "2026-W52": {
+      "semana": "2026-W52",
+      "pasos": 13097,
+      "sueno": 6.1,
+      "rhr": 46,
+      "vo2": 35.0,
+      "hrv": 55,
+      "estres": 25,
+      "dias": [
+        {
+          "fecha": "2026-12-21",
+          "pasos": 5068,
+          "sueno": 6.1,
+          "sueno_score": 89,
+          "rhr": 46,
+          "estres": 20,
+          "hrv": 49,
+          "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 13m",
+            "rem": "1h 29m",
+            "ligero": "3h 22m"
+          },
+          "fuente_dispositivo": {
+            "dispositivo": "Amazfit Helio Strap",
+            "fuente_tipo": "amazfit",
+            "badge_nombre": "Amazfit Helio",
+            "badge_icono": "activity",
+            "badge_color": "purple",
+            "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+            "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+            "hrv_fuente": "Amazfit BioTracker (Zepp)",
+            "rhr_fuente": "Amazfit Helio Strap"
+          }
+        },
+        {
+          "fecha": "2026-12-22",
+          "pasos": 7171,
+          "sueno": 6.2,
+          "sueno_score": 86,
+          "rhr": 46,
+          "estres": 20,
+          "hrv": 59,
+          "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 14m",
+            "rem": "1h 08m",
+            "ligero": "3h 45m"
+          },
+          "fuente_dispositivo": {
+            "dispositivo": "Amazfit Helio Strap",
+            "fuente_tipo": "amazfit",
+            "badge_nombre": "Amazfit Helio",
+            "badge_icono": "activity",
+            "badge_color": "purple",
+            "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+            "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+            "hrv_fuente": "Amazfit BioTracker (Zepp)",
+            "rhr_fuente": "Amazfit Helio Strap"
+          }
+        },
+        {
+          "fecha": "2026-12-23",
+          "pasos": 858,
+          "sueno": 6.0,
+          "sueno_score": 88,
+          "rhr": 46,
+          "estres": 20,
+          "hrv": 57,
+          "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 02m",
+            "rem": "1h 05m",
+            "ligero": "3h 52m"
+          },
+          "fuente_dispositivo": {
+            "dispositivo": "Amazfit Helio Strap",
+            "fuente_tipo": "amazfit",
+            "badge_nombre": "Amazfit Helio",
+            "badge_icono": "activity",
+            "badge_color": "purple",
+            "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+            "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+            "hrv_fuente": "Amazfit BioTracker (Zepp)",
+            "rhr_fuente": "Amazfit Helio Strap"
+          }
+        }
+      ],
+      "actividades": []
     }
   },
   "rutas_gps": {
@@ -10327,10 +9900,10 @@
       "titulo": "Objetivo Semanal de Pasos",
       "subtitulo": "Volumen Aeróbico Base",
       "descripcion": "Mantener al menos 50.000 pasos semanales para optimizar la sensibilidad a la insulina y el gasto energético basal.",
-      "progreso": 69075,
+      "progreso": 64476,
       "meta": 50000,
       "unidad": "pasos",
-      "estado": "¡SUPERADO! 🔥 (138%)",
+      "estado": "¡SUPERADO! 🔥 (129%)",
       "color": "#10B981",
       "icono": "footprints",
       "plazo": "Cierra hoy 23:59",
@@ -10369,7 +9942,7 @@
       "titulo": "Consistencia de Sueño (>7h) & VFC",
       "subtitulo": "Regeneración Celular & Sistema Inmune",
       "descripcion": "Dormir más de 7 horas en al menos 5 noches para estabilizar el sistema nervioso autónomo y mantener la VFC >50 ms.",
-      "progreso": 3,
+      "progreso": 2,
       "meta": 5,
       "unidad": "noches >7h",
       "estado": "Cerca del objetivo (Excelente consistencia)",
@@ -10385,7 +9958,7 @@
     "texto": "🟢 **Estado: Recuperado y listo para retomar carga aeróbica**\n\n**Carga, HRV y sueño:**\nTu organismo está muy fresco: RHR en 48 ppm, HRV en 51 ms, estrés bajo (20) y sueño aceptable (75), con Body Battery en 65. Sin embargo, el ACWR está en **0.0** (0 min de intensidad semanal), lo que confirma desentrenamiento cardiovascular pese a tus sesiones de fuerza y pasos diarios (~7.960/día).\n*Diario personal:* Sin registros esta semana para contrastar sensaciones.\n\n**Plan para los próximos 7 días:**\nIntroduce volumen aeróbico suave de forma progresiva sin abandonar la fuerza: haz **3 sesiones de carrera o caminata rápida en montaña/llano de 35-45 min en Z2** (ritmo cómodo, pudiendo hablar), dejando al menos 1 día de descanso o fuerza suave entre ellas. Evita series o intensidades altas esta semana para construir base sin sobrecargar."
   },
   "acwr": {
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-23",
     "carga_aguda_min_dia": 0.0,
     "carga_cronica_min_dia": 1,
     "ratio_acwr": 0.0,
@@ -10396,6 +9969,6 @@
       "motivos": [],
       "mensaje": "Todo en verde. Sin señales de alarma."
     },
-    "dias_usados": 57
+    "dias_usados": 53
   }
 }
