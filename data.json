@@ -1,6 +1,6 @@
 {
   "usuario": "Luis B.",
-  "ultima_actualizacion": "2026-12-23 09:30:38",
+  "ultima_actualizacion": "2026-12-24 08:30:11",
   "semana_actual": "2026-W52",
   "fuentes_metricas": {
     "sueno": {
@@ -133,7 +133,7 @@
     "meta_pasos": 8000,
     "pasos_semana": 64524,
     "estres": 20,
-    "vo2max": 35.0,
+    "vo2max": 36.0,
     "min_intensidad": 0,
     "intensidad_semana": 0,
     "meta_intensidad": 150,
@@ -158,27 +158,27 @@
     "clima_sugerido": "Condiciones favorables para actividad al aire libre"
   },
   "race_predictor": {
-    "vo2max": 35.0,
+    "vo2max": 36.0,
     "distancias": [
       {
         "prueba": "5K",
-        "tiempo": "33m 04s",
-        "ritmo": "6:37 min/km"
+        "tiempo": "32m 03s",
+        "ritmo": "6:25 min/km"
       },
       {
         "prueba": "10K",
-        "tiempo": "1h 09m 46s",
-        "ritmo": "6:59 min/km"
+        "tiempo": "1h 07m 37s",
+        "ritmo": "6:46 min/km"
       },
       {
         "prueba": "Media Maratón (21K)",
-        "tiempo": "2h 35m 45s",
-        "ritmo": "7:23 min/km"
+        "tiempo": "2h 30m 58s",
+        "ritmo": "7:09 min/km"
       },
       {
         "prueba": "Maratón (42K)",
-        "tiempo": "5h 30m 45s",
-        "ritmo": "7:50 min/km"
+        "tiempo": "5h 20m 34s",
+        "ritmo": "7:36 min/km"
       }
     ],
     "metodo": "Jack Daniels VDOT (estimación fisiológica real)"
@@ -451,7 +451,7 @@
   },
   "curva_fc_dias": {
     "hoy": {
-      "fecha": "2026-12-23",
+      "fecha": "2026-12-24",
       "puntos": [
         {
           "hora": "10:28",
@@ -701,7 +701,7 @@
       }
     },
     "ayer": {
-      "fecha": "2026-12-22",
+      "fecha": "2026-12-23",
       "puntos": [],
       "stats": {}
     }
@@ -3970,7 +3970,7 @@
       "pasos": 13145,
       "sueno": 6.1,
       "rhr": 46,
-      "vo2": 35.0,
+      "vo2": 36.0,
       "hrv": 55,
       "estres": 25,
       "dias": [
@@ -7709,7 +7709,7 @@
       "pasos": 13145,
       "sueno": 6.1,
       "rhr": 46,
-      "vo2": 35.0,
+      "vo2": 36.0,
       "hrv": 55,
       "estres": 25,
       "dias": [
@@ -9958,7 +9958,7 @@
     "texto": "🟢 **Estado: Recuperado y listo para retomar carga aeróbica**\n\n**Carga, HRV y sueño:**\nTu organismo está muy fresco: RHR en 48 ppm, HRV en 51 ms, estrés bajo (20) y sueño aceptable (75), con Body Battery en 65. Sin embargo, el ACWR está en **0.0** (0 min de intensidad semanal), lo que confirma desentrenamiento cardiovascular pese a tus sesiones de fuerza y pasos diarios (~7.960/día).\n*Diario personal:* Sin registros esta semana para contrastar sensaciones.\n\n**Plan para los próximos 7 días:**\nIntroduce volumen aeróbico suave de forma progresiva sin abandonar la fuerza: haz **3 sesiones de carrera o caminata rápida en montaña/llano de 35-45 min en Z2** (ritmo cómodo, pudiendo hablar), dejando al menos 1 día de descanso o fuerza suave entre ellas. Evita series o intensidades altas esta semana para construir base sin sobrecargar."
   },
   "acwr": {
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "carga_aguda_min_dia": 0.0,
     "carga_cronica_min_dia": 1,
     "ratio_acwr": 0.0,
