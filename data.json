@@ -1,6 +1,6 @@
 {
   "usuario": "Luis B.",
-  "ultima_actualizacion": "2026-12-24 08:30:11",
+  "ultima_actualizacion": "2026-12-25 08:30:11",
   "semana_actual": "2026-W52",
   "fuentes_metricas": {
     "sueno": {
@@ -70,7 +70,7 @@
     "carga_aguda": "Equilibrada (Semana en curso)",
     "historial_reciente": "Trabajo consistente (29 sesiones esta semana)"
   },
-  "active_intelligence": "Semana en curso (2026-W52) con 64.524 pasos acumulados. con enfoque en recuperación activa y descanso regenerativo. Tu FC de reposo media semanal se sitúa en 23 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 5.8h/noche ha sostenido tu VFC promedio en 58 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
+  "active_intelligence": "Semana en curso (2026-W52) con 64.524 pasos acumulados. priorizando la preservación de masa muscular y fuerza. Tu FC de reposo media semanal se sitúa en 23 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 5.8h/noche ha sostenido tu VFC promedio en 58 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
   "body_battery": {
     "actual": 74,
     "cargado": 67,
@@ -451,7 +451,7 @@
   },
   "curva_fc_dias": {
     "hoy": {
-      "fecha": "2026-12-24",
+      "fecha": "2026-12-25",
       "puntos": [
         {
           "hora": "10:28",
@@ -701,20 +701,650 @@
       }
     },
     "ayer": {
-      "fecha": "2026-12-23",
-      "puntos": [],
-      "stats": {}
+      "fecha": "2026-12-24",
+      "puntos": [
+        {
+          "hora": "08:00",
+          "bpm": 87,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:02",
+          "bpm": 87,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:04",
+          "bpm": 89,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:06",
+          "bpm": 91,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:08",
+          "bpm": 87,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:10",
+          "bpm": 79,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:12",
+          "bpm": 68,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:14",
+          "bpm": 64,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:16",
+          "bpm": 54,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:18",
+          "bpm": 56,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:20",
+          "bpm": 52,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:22",
+          "bpm": 53,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:24",
+          "bpm": 51,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:26",
+          "bpm": 64,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:28",
+          "bpm": 69,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:30",
+          "bpm": 56,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:32",
+          "bpm": 56,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:34",
+          "bpm": 56,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:36",
+          "bpm": 58,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:38",
+          "bpm": 56,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:40",
+          "bpm": 56,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:42",
+          "bpm": 63,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:44",
+          "bpm": 72,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:46",
+          "bpm": 83,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:48",
+          "bpm": 78,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:50",
+          "bpm": 71,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:52",
+          "bpm": 55,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:54",
+          "bpm": 59,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:56",
+          "bpm": 59,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "08:58",
+          "bpm": 61,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:00",
+          "bpm": 63,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:02",
+          "bpm": 70,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:04",
+          "bpm": 66,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:06",
+          "bpm": 60,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:08",
+          "bpm": 81,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:10",
+          "bpm": 111,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:12",
+          "bpm": 120,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:14",
+          "bpm": 126,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:16",
+          "bpm": 121,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:18",
+          "bpm": 106,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:20",
+          "bpm": 107,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:22",
+          "bpm": 116,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:24",
+          "bpm": 112,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:26",
+          "bpm": 108,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:28",
+          "bpm": 113,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:30",
+          "bpm": 127,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:32",
+          "bpm": 115,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:34",
+          "bpm": 131,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:36",
+          "bpm": 137,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:38",
+          "bpm": 124,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:40",
+          "bpm": 117,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:42",
+          "bpm": 116,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:44",
+          "bpm": 111,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:46",
+          "bpm": 94,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:48",
+          "bpm": 102,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:50",
+          "bpm": 113,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:52",
+          "bpm": 116,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:54",
+          "bpm": 102,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:56",
+          "bpm": 105,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "09:58",
+          "bpm": 99,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:00",
+          "bpm": 107,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:02",
+          "bpm": 85,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:04",
+          "bpm": 82,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:06",
+          "bpm": 77,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:08",
+          "bpm": 77,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:10",
+          "bpm": 68,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:12",
+          "bpm": 82,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:14",
+          "bpm": 81,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:16",
+          "bpm": 76,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:18",
+          "bpm": 65,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:20",
+          "bpm": 64,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:22",
+          "bpm": 63,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:24",
+          "bpm": 65,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:26",
+          "bpm": 70,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:28",
+          "bpm": 67,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:30",
+          "bpm": 64,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:32",
+          "bpm": 66,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:34",
+          "bpm": 71,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:36",
+          "bpm": 60,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:38",
+          "bpm": 64,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:40",
+          "bpm": 61,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:42",
+          "bpm": 60,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:44",
+          "bpm": 62,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:46",
+          "bpm": 59,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:48",
+          "bpm": 65,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:50",
+          "bpm": 62,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:52",
+          "bpm": 60,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:54",
+          "bpm": 62,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:56",
+          "bpm": 59,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "10:58",
+          "bpm": 68,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:00",
+          "bpm": 57,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:02",
+          "bpm": 56,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:04",
+          "bpm": 59,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:06",
+          "bpm": 57,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:08",
+          "bpm": 57,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:10",
+          "bpm": 57,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:12",
+          "bpm": 60,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:14",
+          "bpm": 68,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:16",
+          "bpm": 75,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:18",
+          "bpm": 79,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:20",
+          "bpm": 74,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:22",
+          "bpm": 66,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:24",
+          "bpm": 65,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:26",
+          "bpm": 73,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:28",
+          "bpm": 69,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:30",
+          "bpm": 69,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:32",
+          "bpm": 65,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:34",
+          "bpm": 63,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:36",
+          "bpm": 72,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:38",
+          "bpm": 77,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:40",
+          "bpm": 66,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:42",
+          "bpm": 66,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:44",
+          "bpm": 66,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:46",
+          "bpm": 66,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:48",
+          "bpm": 65,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:50",
+          "bpm": 70,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:52",
+          "bpm": 70,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:54",
+          "bpm": 69,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:56",
+          "bpm": 63,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:58",
+          "bpm": 62,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:00",
+          "bpm": 70,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:02",
+          "bpm": 71,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:04",
+          "bpm": 70,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:06",
+          "bpm": 70,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:08",
+          "bpm": 66,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        }
+      ],
+      "stats": {
+        "min": 51,
+        "max": 137,
+        "rhr": 57
+      }
     }
   },
   "actividades": [
     {
-      "fecha": "2026-12-15",
-      "nombre": "Ciclismo en sala",
-      "duracion": "54m 9s",
+      "fecha": "2026-12-24",
+      "nombre": "Fuerza",
+      "duracion": "45m 15s",
       "distancia": "-",
-      "fc_media_max": "112.0 (Máx 160.0)",
-      "hr_recovery": "-39 ppm (🟢)",
-      "calorias": 391,
+      "fc_media_max": "115.0 (Máx 156.0)",
+      "hr_recovery": "-33 ppm (🟢)",
+      "calorias": 273,
       "has_gps": false,
       "gps": null
     },
@@ -3972,7 +4602,7 @@
       "rhr": 46,
       "vo2": 36.0,
       "hrv": 55,
-      "estres": 25,
+      "estres": 28,
       "dias": [
         {
           "fecha": "2026-12-21",
@@ -4053,7 +4683,327 @@
           }
         }
       ],
-      "actividades": []
+      "actividades": [
+        {
+          "fecha": "2026-12-24",
+          "nombre": "Fuerza",
+          "duracion": "45m 15s",
+          "distancia": "-",
+          "fc_media_max": "115.0 (Máx 156.0)",
+          "hr_recovery": "-33 ppm (🟢)",
+          "calorias": 273,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-07",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "90 (108) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 27,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-08",
+          "nombre": "Entrenamiento de Fuerza (Connect)",
+          "duracion": "44 min",
+          "distancia": "-",
+          "fc_media_max": "129 (150) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 296,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-08",
+          "nombre": "Other (Amazfit)",
+          "duracion": "6 min",
+          "distancia": "-",
+          "fc_media_max": "102 (123) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 45,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-15",
+          "nombre": "Entrenamiento de Fuerza (Connect)",
+          "duracion": "1h 11m",
+          "distancia": "-",
+          "fc_media_max": "111 (145) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 276,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-15",
+          "nombre": "Other (Amazfit)",
+          "duracion": "11 min",
+          "distancia": "-",
+          "fc_media_max": "100 (130) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 83,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-17",
+          "nombre": "Ciclismo (Connect)",
+          "duracion": "50 min",
+          "distancia": "-",
+          "fc_media_max": "126 (164) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 302,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-17",
+          "nombre": "Other (Amazfit)",
+          "duracion": "6 min",
+          "distancia": "-",
+          "fc_media_max": "92 (117) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 37,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-18",
+          "nombre": "Other (Amazfit)",
+          "duracion": "40 min",
+          "distancia": "-",
+          "fc_media_max": "101 (139) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 292,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-21",
+          "nombre": "Other (Amazfit)",
+          "duracion": "11 min",
+          "distancia": "-",
+          "fc_media_max": "93 (106) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 68,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-26",
+          "nombre": "Other (Amazfit)",
+          "duracion": "6 min",
+          "distancia": "-",
+          "fc_media_max": "100 (118) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 44,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-01",
+          "nombre": "Other (Amazfit)",
+          "duracion": "8 min",
+          "distancia": "-",
+          "fc_media_max": "96 (121) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 56,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-01",
+          "nombre": "Ciclismo (Connect)",
+          "duracion": "55 min",
+          "distancia": "-",
+          "fc_media_max": "132 (168) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 297,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-02",
+          "nombre": "Other (Amazfit)",
+          "duracion": "12 min",
+          "distancia": "-",
+          "fc_media_max": "102 (137) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 93,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-03",
+          "nombre": "Other (Amazfit)",
+          "duracion": "15 min",
+          "distancia": "-",
+          "fc_media_max": "107 (127) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 128,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-05",
+          "nombre": "Other (Amazfit)",
+          "duracion": "13 min",
+          "distancia": "-",
+          "fc_media_max": "91 (112) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 36,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-06",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "96 (122) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 34,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-07",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "93 (118) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 34,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-08",
+          "nombre": "Other (Amazfit)",
+          "duracion": "7 min",
+          "distancia": "-",
+          "fc_media_max": "98 (125) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 51,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-11",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "100 (129) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 38,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-13",
+          "nombre": "Entrenamiento de Fuerza (Connect)",
+          "duracion": "1h 27m",
+          "distancia": "-",
+          "fc_media_max": "107 (150) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 269,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-13",
+          "nombre": "Other (Amazfit)",
+          "duracion": "49 min",
+          "distancia": "-",
+          "fc_media_max": "107 (148) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 397,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-14",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "92 (120) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 32,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-15",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "93 (121) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 30,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-17",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "94 (114) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 36,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-18",
+          "nombre": "Other (Amazfit)",
+          "duracion": "31 min",
+          "distancia": "-",
+          "fc_media_max": "96 (129) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 142,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-20",
+          "nombre": "Other (Amazfit)",
+          "duracion": "9 min",
+          "distancia": "-",
+          "fc_media_max": "88 (131) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 32,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "nombre": "Ciclismo (Amazfit)",
+          "duracion": "53 min",
+          "distancia": "-",
+          "fc_media_max": "125 (167) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 538,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "nombre": "Other (Amazfit)",
+          "duracion": "35 min",
+          "distancia": "-",
+          "fc_media_max": "103 (130) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 261,
+          "has_gps": false,
+          "gps": null
+        }
+      ]
     }
   ],
   "semanas_detalle": {
@@ -7711,7 +8661,7 @@
       "rhr": 46,
       "vo2": 36.0,
       "hrv": 55,
-      "estres": 25,
+      "estres": 28,
       "dias": [
         {
           "fecha": "2026-12-21",
@@ -7792,7 +8742,327 @@
           }
         }
       ],
-      "actividades": []
+      "actividades": [
+        {
+          "fecha": "2026-12-24",
+          "nombre": "Fuerza",
+          "duracion": "45m 15s",
+          "distancia": "-",
+          "fc_media_max": "115.0 (Máx 156.0)",
+          "hr_recovery": "-33 ppm (🟢)",
+          "calorias": 273,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-07",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "90 (108) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 27,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-08",
+          "nombre": "Entrenamiento de Fuerza (Connect)",
+          "duracion": "44 min",
+          "distancia": "-",
+          "fc_media_max": "129 (150) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 296,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-08",
+          "nombre": "Other (Amazfit)",
+          "duracion": "6 min",
+          "distancia": "-",
+          "fc_media_max": "102 (123) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 45,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-15",
+          "nombre": "Entrenamiento de Fuerza (Connect)",
+          "duracion": "1h 11m",
+          "distancia": "-",
+          "fc_media_max": "111 (145) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 276,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-15",
+          "nombre": "Other (Amazfit)",
+          "duracion": "11 min",
+          "distancia": "-",
+          "fc_media_max": "100 (130) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 83,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-17",
+          "nombre": "Ciclismo (Connect)",
+          "duracion": "50 min",
+          "distancia": "-",
+          "fc_media_max": "126 (164) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 302,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-17",
+          "nombre": "Other (Amazfit)",
+          "duracion": "6 min",
+          "distancia": "-",
+          "fc_media_max": "92 (117) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 37,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-18",
+          "nombre": "Other (Amazfit)",
+          "duracion": "40 min",
+          "distancia": "-",
+          "fc_media_max": "101 (139) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 292,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-21",
+          "nombre": "Other (Amazfit)",
+          "duracion": "11 min",
+          "distancia": "-",
+          "fc_media_max": "93 (106) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 68,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-11-26",
+          "nombre": "Other (Amazfit)",
+          "duracion": "6 min",
+          "distancia": "-",
+          "fc_media_max": "100 (118) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 44,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-01",
+          "nombre": "Other (Amazfit)",
+          "duracion": "8 min",
+          "distancia": "-",
+          "fc_media_max": "96 (121) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 56,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-01",
+          "nombre": "Ciclismo (Connect)",
+          "duracion": "55 min",
+          "distancia": "-",
+          "fc_media_max": "132 (168) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 297,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-02",
+          "nombre": "Other (Amazfit)",
+          "duracion": "12 min",
+          "distancia": "-",
+          "fc_media_max": "102 (137) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 93,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-03",
+          "nombre": "Other (Amazfit)",
+          "duracion": "15 min",
+          "distancia": "-",
+          "fc_media_max": "107 (127) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 128,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-05",
+          "nombre": "Other (Amazfit)",
+          "duracion": "13 min",
+          "distancia": "-",
+          "fc_media_max": "91 (112) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 36,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-06",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "96 (122) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 34,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-07",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "93 (118) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 34,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-08",
+          "nombre": "Other (Amazfit)",
+          "duracion": "7 min",
+          "distancia": "-",
+          "fc_media_max": "98 (125) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 51,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-11",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "100 (129) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 38,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-13",
+          "nombre": "Entrenamiento de Fuerza (Connect)",
+          "duracion": "1h 27m",
+          "distancia": "-",
+          "fc_media_max": "107 (150) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 269,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-13",
+          "nombre": "Other (Amazfit)",
+          "duracion": "49 min",
+          "distancia": "-",
+          "fc_media_max": "107 (148) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 397,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-14",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "92 (120) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 32,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-15",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "93 (121) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 30,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-17",
+          "nombre": "Other (Amazfit)",
+          "duracion": "5 min",
+          "distancia": "-",
+          "fc_media_max": "94 (114) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 36,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-18",
+          "nombre": "Other (Amazfit)",
+          "duracion": "31 min",
+          "distancia": "-",
+          "fc_media_max": "96 (129) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 142,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-20",
+          "nombre": "Other (Amazfit)",
+          "duracion": "9 min",
+          "distancia": "-",
+          "fc_media_max": "88 (131) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 32,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "nombre": "Ciclismo (Amazfit)",
+          "duracion": "53 min",
+          "distancia": "-",
+          "fc_media_max": "125 (167) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 538,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2026-12-22",
+          "nombre": "Other (Amazfit)",
+          "duracion": "35 min",
+          "distancia": "-",
+          "fc_media_max": "103 (130) ppm",
+          "hr_recovery": "-35 ppm en 1 min",
+          "calorias": 261,
+          "has_gps": false,
+          "gps": null
+        }
+      ]
     }
   },
   "rutas_gps": {
@@ -9958,7 +11228,7 @@
     "texto": "🟢 **Estado: Recuperado y listo para retomar carga aeróbica**\n\n**Carga, HRV y sueño:**\nTu organismo está muy fresco: RHR en 48 ppm, HRV en 51 ms, estrés bajo (20) y sueño aceptable (75), con Body Battery en 65. Sin embargo, el ACWR está en **0.0** (0 min de intensidad semanal), lo que confirma desentrenamiento cardiovascular pese a tus sesiones de fuerza y pasos diarios (~7.960/día).\n*Diario personal:* Sin registros esta semana para contrastar sensaciones.\n\n**Plan para los próximos 7 días:**\nIntroduce volumen aeróbico suave de forma progresiva sin abandonar la fuerza: haz **3 sesiones de carrera o caminata rápida en montaña/llano de 35-45 min en Z2** (ritmo cómodo, pudiendo hablar), dejando al menos 1 día de descanso o fuerza suave entre ellas. Evita series o intensidades altas esta semana para construir base sin sobrecargar."
   },
   "acwr": {
-    "fecha": "2026-12-24",
+    "fecha": "2026-12-25",
     "carga_aguda_min_dia": 0.0,
     "carga_cronica_min_dia": 1,
     "ratio_acwr": 0.0,
