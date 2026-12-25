@@ -1,6 +1,6 @@
 {
   "usuario": "Luis B.",
-  "ultima_actualizacion": "2026-12-25 22:27:50",
+  "ultima_actualizacion": "2026-12-25 22:28:11",
   "semana_actual": "2026-W52",
   "fuentes_metricas": {
     "sueno": {
@@ -11240,5 +11240,414 @@
       "mensaje": "Todo en verde. Sin señales de alarma."
     },
     "dias_usados": 53
-  }
+  },
+  "actividades_recientes": [
+    {
+      "id": "i227794506",
+      "fecha": "2026-12-25 22:03",
+      "nombre": "Night Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 2.3,
+      "calorias": 12,
+      "fc_media": 100,
+      "fc_max": 128,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i227775134",
+      "fecha": "2026-12-25 20:50",
+      "nombre": "Night Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 4.4,
+      "calorias": 24,
+      "fc_media": 103,
+      "fc_max": 163,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i227771533",
+      "fecha": "2026-12-25 20:21",
+      "nombre": "Night Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 16.9,
+      "calorias": 46,
+      "fc_media": 94,
+      "fc_max": 123,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i227757807",
+      "fecha": "2026-12-25 19:39",
+      "nombre": "Evening Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 2.0,
+      "calorias": 10,
+      "fc_media": 100,
+      "fc_max": 112,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i227754205",
+      "fecha": "2026-12-25 19:25",
+      "nombre": "Evening Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 2.1,
+      "calorias": 9,
+      "fc_media": 97,
+      "fc_max": 112,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i227750846",
+      "fecha": "2026-12-25 19:08",
+      "nombre": "Evening Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 2.7,
+      "calorias": 13,
+      "fc_media": 97,
+      "fc_max": 112,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i227693271",
+      "fecha": "2026-12-25 16:19",
+      "nombre": "Afternoon Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 2.5,
+      "calorias": 13,
+      "fc_media": 99,
+      "fc_max": 109,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i227649690",
+      "fecha": "2026-12-25 13:55",
+      "nombre": "Lunch Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 11.7,
+      "calorias": 37,
+      "fc_media": 91,
+      "fc_max": 130,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i227491489",
+      "fecha": "2026-12-25 01:14",
+      "nombre": "Early morning Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 22.0,
+      "calorias": 118,
+      "fc_media": 94,
+      "fc_max": 111,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i227441594",
+      "fecha": "2026-12-24 20:41",
+      "nombre": "Night Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 2.2,
+      "calorias": 10,
+      "fc_media": 95,
+      "fc_max": 105,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "21451450615",
+      "fecha": "2026-12-24 09:09",
+      "nombre": null,
+      "tipo": null,
+      "duracion_min": 0.0,
+      "calorias": null,
+      "fc_media": null,
+      "fc_max": null,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i227028370",
+      "fecha": "2026-12-23 22:53",
+      "nombre": "Night Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 6.3,
+      "calorias": 39,
+      "fc_media": 100,
+      "fc_max": 123,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i227014596",
+      "fecha": "2026-12-23 22:11",
+      "nombre": "Night Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 2.0,
+      "calorias": 6,
+      "fc_media": 108,
+      "fc_max": 120,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i227010349",
+      "fecha": "2026-12-23 21:52",
+      "nombre": "Night Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 6.0,
+      "calorias": 35,
+      "fc_media": 95,
+      "fc_max": 123,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i227002682",
+      "fecha": "2026-12-23 21:22",
+      "nombre": "Night Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 7.0,
+      "calorias": 44,
+      "fc_media": 101,
+      "fc_max": 127,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226821267",
+      "fecha": "2026-12-23 13:34",
+      "nombre": "Lunch Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 3.4,
+      "calorias": 19,
+      "fc_media": 97,
+      "fc_max": 105,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711972",
+      "fecha": "2026-12-22 21:55",
+      "nombre": "Entrenamiento nocturno",
+      "tipo": "Workout",
+      "duracion_min": 3.7,
+      "calorias": 20,
+      "fc_media": 92,
+      "fc_max": 104,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711971",
+      "fecha": "2026-12-22 20:35",
+      "nombre": "Entrenamiento vespertino",
+      "tipo": "Workout",
+      "duracion_min": 35.1,
+      "calorias": 261,
+      "fc_media": 104,
+      "fc_max": 130,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711965",
+      "fecha": "2026-12-22 19:41",
+      "nombre": "Bicicleta al anochecer",
+      "tipo": "Ride",
+      "duracion_min": 53.3,
+      "calorias": 538,
+      "fc_media": 125,
+      "fc_max": 164,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711957",
+      "fecha": "2026-12-20 18:37",
+      "nombre": "Entrenamiento vespertino",
+      "tipo": "Workout",
+      "duracion_min": 2.1,
+      "calorias": 9,
+      "fc_media": 97,
+      "fc_max": 106,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711954",
+      "fecha": "2026-12-20 13:50",
+      "nombre": "Entrenamiento por la tarde",
+      "tipo": "Workout",
+      "duracion_min": 9.9,
+      "calorias": 32,
+      "fc_media": 90,
+      "fc_max": 131,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711950",
+      "fecha": "2026-12-19 20:27",
+      "nombre": "Entrenamiento vespertino",
+      "tipo": "Workout",
+      "duracion_min": 3.9,
+      "calorias": 18,
+      "fc_media": 111,
+      "fc_max": 132,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711946",
+      "fecha": "2026-12-18 13:12",
+      "nombre": "Entrenamiento por la tarde",
+      "tipo": "Workout",
+      "duracion_min": 3.0,
+      "calorias": 15,
+      "fc_media": 103,
+      "fc_max": 114,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711938",
+      "fecha": "2026-12-18 12:48",
+      "nombre": "Entrenamiento a la hora del almuerzo",
+      "tipo": "Workout",
+      "duracion_min": 11.0,
+      "calorias": 64,
+      "fc_media": 97,
+      "fc_max": 126,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711933",
+      "fecha": "2026-12-18 11:17",
+      "nombre": "Entrenamiento a la hora del almuerzo",
+      "tipo": "Workout",
+      "duracion_min": 31.0,
+      "calorias": 142,
+      "fc_media": 98,
+      "fc_max": 129,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711929",
+      "fecha": "2026-12-17 17:10",
+      "nombre": "Entrenamiento por la tarde",
+      "tipo": "Workout",
+      "duracion_min": 5.8,
+      "calorias": 36,
+      "fc_media": 101,
+      "fc_max": 114,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711924",
+      "fecha": "2026-12-16 08:50",
+      "nombre": "Entrenamiento matutino",
+      "tipo": "Workout",
+      "duracion_min": 3.0,
+      "calorias": 14,
+      "fc_media": 103,
+      "fc_max": 118,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "21358083455",
+      "fecha": "2026-12-15 19:40",
+      "nombre": null,
+      "tipo": null,
+      "duracion_min": 0.0,
+      "calorias": null,
+      "fc_media": null,
+      "fc_max": null,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711921",
+      "fecha": "2026-12-15 14:35",
+      "nombre": "Entrenamiento por la tarde",
+      "tipo": "Workout",
+      "duracion_min": 5.2,
+      "calorias": 30,
+      "fc_media": 105,
+      "fc_max": 121,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711919",
+      "fecha": "2026-12-14 23:03",
+      "nombre": "Entrenamiento nocturno",
+      "tipo": "Workout",
+      "duracion_min": 8.7,
+      "calorias": 59,
+      "fc_media": 107,
+      "fc_max": 139,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711911",
+      "fecha": "2026-12-14 22:19",
+      "nombre": "Entrenamiento nocturno",
+      "tipo": "Workout",
+      "duracion_min": 5.6,
+      "calorias": 32,
+      "fc_media": 103,
+      "fc_max": 120,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711908",
+      "fecha": "2026-12-14 12:32",
+      "nombre": "Entrenamiento a la hora del almuerzo",
+      "tipo": "Workout",
+      "duracion_min": 3.6,
+      "calorias": 22,
+      "fc_media": 100,
+      "fc_max": 111,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711899",
+      "fecha": "2026-12-13 10:14",
+      "nombre": "Entrenamiento matutino",
+      "tipo": "Workout",
+      "duracion_min": 49.8,
+      "calorias": 397,
+      "fc_media": 108,
+      "fc_max": 148,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "21329311825",
+      "fecha": "2026-12-13 10:11",
+      "nombre": null,
+      "tipo": null,
+      "duracion_min": 0.0,
+      "calorias": null,
+      "fc_media": null,
+      "fc_max": null,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711895",
+      "fecha": "2026-12-11 14:36",
+      "nombre": "Entrenamiento por la tarde",
+      "tipo": "Workout",
+      "duracion_min": 12.3,
+      "calorias": 94,
+      "fc_media": 108,
+      "fc_max": 131,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711891",
+      "fecha": "2026-12-11 14:19",
+      "nombre": "Entrenamiento por la tarde",
+      "tipo": "Workout",
+      "duracion_min": 3.0,
+      "calorias": 13,
+      "fc_media": 112,
+      "fc_max": 152,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i226711886",
+      "fecha": "2026-12-11 09:48",
+      "nombre": "Entrenamiento matutino",
+      "tipo": "Workout",
+      "duracion_min": 5.6,
+      "calorias": 38,
+      "fc_media": 107,
+      "fc_max": 124,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    }
+  ]
 }
