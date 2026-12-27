@@ -1,6 +1,6 @@
 {
   "usuario": "Luis B.",
-  "ultima_actualizacion": "2026-12-26 08:30:12",
+  "ultima_actualizacion": "2026-12-27 08:30:13",
   "semana_actual": "2026-W52",
   "fuentes_metricas": {
     "sueno": {
@@ -70,7 +70,7 @@
     "carga_aguda": "Equilibrada (Semana en curso)",
     "historial_reciente": "Trabajo consistente (29 sesiones esta semana)"
   },
-  "active_intelligence": "Semana en curso (2026-W52) con 64.667 pasos acumulados. priorizando la preservación de masa muscular y fuerza. Tu FC de reposo media semanal se sitúa en 25 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 6.1h/noche ha sostenido tu VFC promedio en 58 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
+  "active_intelligence": "Semana en curso (2026-W52) con 63.544 pasos acumulados. priorizando la preservación de masa muscular y fuerza. Tu FC de reposo media semanal se sitúa en 32 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 6.3h/noche ha sostenido tu VFC promedio en 57 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
   "body_battery": {
     "actual": 64,
     "cargado": 57,
@@ -119,7 +119,7 @@
     "fuente": "Amazfit Helio Strap (Fusión Bio-Energía)"
   },
   "metricas_clave": {
-    "fecha": "2026-12-26",
+    "fecha": "2026-12-27",
     "rhr": 67,
     "hrv": 55,
     "sueno_horas": 8.57,
@@ -131,7 +131,7 @@
     },
     "pasos": 8490,
     "meta_pasos": 8000,
-    "pasos_semana": 64667,
+    "pasos_semana": 63544,
     "estres": 20,
     "vo2max": 35.0,
     "min_intensidad": 0,
@@ -451,7 +451,7 @@
   },
   "curva_fc_dias": {
     "hoy": {
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "puntos": [
         {
           "hora": "10:28",
@@ -701,7 +701,7 @@
       }
     },
     "ayer": {
-      "fecha": "2026-12-25",
+      "fecha": "2026-12-26",
       "puntos": [],
       "stats": {}
     }
@@ -2193,32 +2193,6 @@
   },
   "desglose_diario": [
     {
-      "fecha": "2026-12-15",
-      "pasos": 9613,
-      "sueno": 6.6,
-      "sueno_score": 85,
-      "rhr": 0,
-      "estres": 20,
-      "hrv": 67,
-      "min_intensidad": 0,
-      "sueno_fases": {
-        "profundo": "0h 55m",
-        "rem": "1h 51m",
-        "ligero": "3h 45m"
-      },
-      "fuente_dispositivo": {
-        "dispositivo": "Amazfit Helio Strap",
-        "fuente_tipo": "amazfit",
-        "badge_nombre": "Amazfit Helio",
-        "badge_icono": "activity",
-        "badge_color": "purple",
-        "sueno_fuente": "Amazfit Helio Strap (Zepp)",
-        "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
-        "hrv_fuente": "Amazfit BioTracker (Zepp)",
-        "rhr_fuente": "Amazfit Helio Strap"
-      }
-    },
-    {
       "fecha": "2026-12-16",
       "pasos": 5511,
       "sueno": 6.2,
@@ -2428,6 +2402,32 @@
     },
     {
       "fecha": "2026-12-25",
+      "pasos": 8490,
+      "sueno": 8.57,
+      "sueno_score": 85,
+      "rhr": 67,
+      "estres": 20,
+      "hrv": 55,
+      "min_intensidad": 0,
+      "sueno_fases": {
+        "profundo": "1h 20m",
+        "rem": "1h 45m",
+        "ligero": "3h 30m"
+      },
+      "fuente_dispositivo": {
+        "dispositivo": "Amazfit Helio Strap",
+        "fuente_tipo": "amazfit",
+        "badge_nombre": "Amazfit Helio",
+        "badge_icono": "activity",
+        "badge_color": "purple",
+        "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+        "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+        "hrv_fuente": "Amazfit BioTracker (Zepp)",
+        "rhr_fuente": "Amazfit Helio Strap"
+      }
+    },
+    {
+      "fecha": "2026-12-26",
       "pasos": 8490,
       "sueno": 8.57,
       "sueno_score": 85,
@@ -3967,9 +3967,9 @@
     },
     {
       "semana": "2026-W52",
-      "pasos": 21635,
-      "sueno": 6.7,
-      "rhr": 51,
+      "pasos": 30125,
+      "sueno": 7.1,
+      "rhr": 54,
       "vo2": 35.0,
       "hrv": 55,
       "estres": 28,
@@ -4054,6 +4054,32 @@
         },
         {
           "fecha": "2026-12-25",
+          "pasos": 8490,
+          "sueno": 8.57,
+          "sueno_score": 85,
+          "rhr": 67,
+          "estres": 20,
+          "hrv": 55,
+          "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 20m",
+            "rem": "1h 45m",
+            "ligero": "3h 30m"
+          },
+          "fuente_dispositivo": {
+            "dispositivo": "Amazfit Helio Strap",
+            "fuente_tipo": "amazfit",
+            "badge_nombre": "Amazfit Helio",
+            "badge_icono": "activity",
+            "badge_color": "purple",
+            "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+            "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+            "hrv_fuente": "Amazfit BioTracker (Zepp)",
+            "rhr_fuente": "Amazfit Helio Strap"
+          }
+        },
+        {
+          "fecha": "2026-12-26",
           "pasos": 8490,
           "sueno": 8.57,
           "sueno_score": 85,
@@ -8052,9 +8078,9 @@
     },
     "2026-W52": {
       "semana": "2026-W52",
-      "pasos": 21635,
-      "sueno": 6.7,
-      "rhr": 51,
+      "pasos": 30125,
+      "sueno": 7.1,
+      "rhr": 54,
       "vo2": 35.0,
       "hrv": 55,
       "estres": 28,
@@ -8139,6 +8165,32 @@
         },
         {
           "fecha": "2026-12-25",
+          "pasos": 8490,
+          "sueno": 8.57,
+          "sueno_score": 85,
+          "rhr": 67,
+          "estres": 20,
+          "hrv": 55,
+          "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 20m",
+            "rem": "1h 45m",
+            "ligero": "3h 30m"
+          },
+          "fuente_dispositivo": {
+            "dispositivo": "Amazfit Helio Strap",
+            "fuente_tipo": "amazfit",
+            "badge_nombre": "Amazfit Helio",
+            "badge_icono": "activity",
+            "badge_color": "purple",
+            "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+            "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+            "hrv_fuente": "Amazfit BioTracker (Zepp)",
+            "rhr_fuente": "Amazfit Helio Strap"
+          }
+        },
+        {
+          "fecha": "2026-12-26",
           "pasos": 8490,
           "sueno": 8.57,
           "sueno_score": 85,
@@ -10592,10 +10644,10 @@
       "titulo": "Objetivo Semanal de Pasos",
       "subtitulo": "Volumen Aeróbico Base",
       "descripcion": "Mantener al menos 50.000 pasos semanales para optimizar la sensibilidad a la insulina y el gasto energético basal.",
-      "progreso": 64667,
+      "progreso": 63544,
       "meta": 50000,
       "unidad": "pasos",
-      "estado": "¡SUPERADO! 🔥 (129%)",
+      "estado": "¡SUPERADO! 🔥 (127%)",
       "color": "#10B981",
       "icono": "footprints",
       "plazo": "Cierra hoy 23:59",
@@ -10634,7 +10686,7 @@
       "titulo": "Consistencia de Sueño (>7h) & VFC",
       "subtitulo": "Regeneración Celular & Sistema Inmune",
       "descripcion": "Dormir más de 7 horas en al menos 5 noches para estabilizar el sistema nervioso autónomo y mantener la VFC >50 ms.",
-      "progreso": 3,
+      "progreso": 4,
       "meta": 5,
       "unidad": "noches >7h",
       "estado": "Cerca del objetivo (Excelente consistencia)",
@@ -10650,7 +10702,7 @@
     "texto": "🟢 **Estado: Recuperado y listo para retomar carga aeróbica**\n\n**Carga, HRV y sueño:**\nTu organismo está muy fresco: RHR en 48 ppm, HRV en 51 ms, estrés bajo (20) y sueño aceptable (75), con Body Battery en 65. Sin embargo, el ACWR está en **0.0** (0 min de intensidad semanal), lo que confirma desentrenamiento cardiovascular pese a tus sesiones de fuerza y pasos diarios (~7.960/día).\n*Diario personal:* Sin registros esta semana para contrastar sensaciones.\n\n**Plan para los próximos 7 días:**\nIntroduce volumen aeróbico suave de forma progresiva sin abandonar la fuerza: haz **3 sesiones de carrera o caminata rápida en montaña/llano de 35-45 min en Z2** (ritmo cómodo, pudiendo hablar), dejando al menos 1 día de descanso o fuerza suave entre ellas. Evita series o intensidades altas esta semana para construir base sin sobrecargar."
   },
   "acwr": {
-    "fecha": "2026-12-26",
+    "fecha": "2026-12-27",
     "carga_aguda_min_dia": 0.0,
     "carga_cronica_min_dia": 1,
     "ratio_acwr": 0.0,
@@ -10661,7 +10713,7 @@
       "motivos": [],
       "mensaje": "Todo en verde. Sin señales de alarma."
     },
-    "dias_usados": 54
+    "dias_usados": 55
   },
   "actividades_recientes": [
     {
@@ -11040,62 +11092,6 @@
     }
   ],
   "wellness_intervals": [
-    {
-      "id": "2026-12-12",
-      "ctl": 0.83427566,
-      "atl": 5.0482583,
-      "rampRate": -0.15130466,
-      "ctlLoad": 0.0,
-      "atlLoad": 0.0,
-      "sportInfo": [
-        {
-          "type": "Ride",
-          "eftp": 146.23375,
-          "wPrime": 10918.129,
-          "pMax": 228.24324
-        }
-      ],
-      "updated": "2026-12-23T07:59:47.134+00:00",
-      "weight": null,
-      "restingHR": 52,
-      "hrv": 50.0,
-      "hrvSDNN": null,
-      "menstrualPhase": null,
-      "menstrualPhasePredicted": null,
-      "kcalConsumed": null,
-      "sleepSecs": 22320,
-      "sleepScore": 64.0,
-      "sleepQuality": 3,
-      "avgSleepingHR": null,
-      "soreness": null,
-      "fatigue": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "spO2": null,
-      "systolic": null,
-      "diastolic": null,
-      "hydration": null,
-      "hydrationVolume": null,
-      "readiness": null,
-      "baevskySI": null,
-      "bloodGlucose": null,
-      "lactate": null,
-      "bodyFat": null,
-      "abdomen": null,
-      "vo2max": null,
-      "comments": null,
-      "steps": 9836,
-      "floorsClimbed": null,
-      "respiration": null,
-      "carbohydrates": null,
-      "protein": null,
-      "fatTotal": null,
-      "locked": null,
-      "tempWeight": false,
-      "tempRestingHR": false
-    },
     {
       "id": "2026-12-13",
       "ctl": 0.81464654,
@@ -11783,7 +11779,7 @@
           "pMax": 227.78699
         }
       ],
-      "updated": "2026-12-25T21:23:35.302+00:00",
+      "updated": "2026-12-26T08:22:21.184+00:00",
       "weight": null,
       "restingHR": 67,
       "hrv": 32.0,
@@ -11814,7 +11810,7 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 8490,
+      "steps": 8579,
       "floorsClimbed": null,
       "respiration": null,
       "carbohydrates": null,
@@ -11829,6 +11825,62 @@
       "ctl": 2.044294,
       "atl": 15.284516,
       "rampRate": 0.8674948,
+      "ctlLoad": 0.0,
+      "atlLoad": 0.0,
+      "sportInfo": [
+        {
+          "type": "Ride",
+          "eftp": 148.0,
+          "wPrime": 11003.0,
+          "pMax": 227.78699
+        }
+      ],
+      "updated": "2026-12-26T20:03:30.366+00:00",
+      "weight": null,
+      "restingHR": 52,
+      "hrv": null,
+      "hrvSDNN": null,
+      "menstrualPhase": null,
+      "menstrualPhasePredicted": null,
+      "kcalConsumed": null,
+      "sleepSecs": 23280,
+      "sleepScore": 67.0,
+      "sleepQuality": 3,
+      "avgSleepingHR": null,
+      "soreness": null,
+      "fatigue": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "spO2": null,
+      "systolic": null,
+      "diastolic": null,
+      "hydration": null,
+      "hydrationVolume": null,
+      "readiness": null,
+      "baevskySI": null,
+      "bloodGlucose": null,
+      "lactate": null,
+      "bodyFat": null,
+      "abdomen": null,
+      "vo2max": null,
+      "comments": null,
+      "steps": 2644,
+      "floorsClimbed": null,
+      "respiration": null,
+      "carbohydrates": null,
+      "protein": null,
+      "fatTotal": null,
+      "locked": null,
+      "tempWeight": false,
+      "tempRestingHR": false
+    },
+    {
+      "id": "2026-12-27",
+      "ctl": 1.9961953,
+      "atl": 13.249809,
+      "rampRate": 0.84708416,
       "ctlLoad": 0.0,
       "atlLoad": 0.0,
       "sportInfo": [
