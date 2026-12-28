@@ -1,6 +1,6 @@
 {
   "usuario": "Luis B.",
-  "ultima_actualizacion": "2026-12-28 08:30:15",
+  "ultima_actualizacion": "2026-12-28 08:33:12",
   "semana_actual": "2026-W53",
   "fuentes_metricas": {
     "sueno": {
@@ -64,21 +64,21 @@
   "disposicion_rendimiento": {
     "score": 86,
     "nivel": "ÓPTIMA",
-    "hrv_status": "Equilibrada (50 ms)",
+    "hrv_status": "Equilibrada (55 ms)",
     "recuperacion_horas": 0,
     "sueno_calidad": "Reparador (0.0h)",
     "carga_aguda": "Equilibrada (Semana en curso)",
     "historial_reciente": "Trabajo consistente (30 sesiones esta semana)"
   },
-  "active_intelligence": "Semana en curso (2026-W53) con 58.274 pasos acumulados. priorizando la preservación de masa muscular y fuerza. Tu FC de reposo media semanal se sitúa en 43 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 5.9h/noche ha sostenido tu VFC promedio en 55 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
+  "active_intelligence": "Semana en curso (2026-W53) con 58.274 pasos acumulados. priorizando la preservación de masa muscular y fuerza. Tu FC de reposo media semanal se sitúa en 43 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 5.9h/noche ha sostenido tu VFC promedio en 56 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
   "body_battery": {
-    "actual": 69,
-    "cargado": 62,
+    "actual": 71,
+    "cargado": 64,
     "drenado": 18,
-    "max": 87,
+    "max": 89,
     "min": 25,
-    "descanso_nocturno": "Recuperación (+62 pts)",
-    "momento_pico": "Pico al despertar (87 pts)",
+    "descanso_nocturno": "Recuperación (+64 pts)",
+    "momento_pico": "Pico al despertar (89 pts)",
     "curva_puntos": [
       {
         "hora": "00:00",
@@ -86,26 +86,26 @@
       },
       {
         "hora": "03:00",
-        "valor": 49
+        "valor": 50
       },
       {
         "hora": "06:46",
-        "valor": 87
+        "valor": 89
       },
       {
         "hora": "08:30",
-        "valor": 82
+        "valor": 84
       },
       {
         "hora": "11:00",
-        "valor": 69
+        "valor": 71
       }
     ],
     "factores_impacto": [
       {
         "nombre": "Sueño Nocturno (Amazfit Zepp)",
         "subtitulo": "0.0h reparador (Score 85)",
-        "impacto": "+62 ↑",
+        "impacto": "+64 ↑",
         "es_recuperacion": true
       },
       {
@@ -115,19 +115,19 @@
         "es_recuperacion": false
       }
     ],
-    "analisis_clinico": "Recarga nocturna estimada en +62 puntos impulsada por 0.0h de descanso profundo y una VFC de 50 ms. Alcanzaste un pico de 87/100 al despertar, situándote actualmente en 69/100 tras un drenaje de 18 puntos.",
+    "analisis_clinico": "Recarga nocturna estimada en +64 puntos impulsada por 0.0h de descanso profundo y una VFC de 55 ms. Alcanzaste un pico de 89/100 al despertar, situándote actualmente en 71/100 tras un drenaje de 18 puntos.",
     "fuente": "Amazfit Helio Strap (Fusión Bio-Energía)"
   },
   "metricas_clave": {
     "fecha": "2026-12-28",
     "rhr": 48,
-    "hrv": 50,
+    "hrv": 55,
     "sueno_horas": 0.0,
     "sueno_score": 85,
     "sueno_fases": {
-      "profundo": "1h 05m",
-      "rem": "1h 14m",
-      "ligero": "3h 49m"
+      "profundo": "1h 20m",
+      "rem": "1h 45m",
+      "ligero": "3h 30m"
     },
     "pasos": 0,
     "meta_pasos": 8000,
@@ -151,8 +151,8 @@
   },
   "morning_report": {
     "saludo": "¡Buenos días, Luis!",
-    "resumen_descanso": "Tu sueño ha sido reparador (0.0h) con un Body Battery al 69% de energía.",
-    "estado_vfc": "VFC nocturna equilibrada en 50 ms dentro de tu rango basal habitual.",
+    "resumen_descanso": "Tu sueño ha sido reparador (0.0h) con un Body Battery al 71% de energía.",
+    "estado_vfc": "VFC nocturna equilibrada en 55 ms dentro de tu rango basal habitual.",
     "prediccion_dia": "Disposición para el rendimiento: ÓPTIMA. Recomendado mantener caminata o entrenamiento aeróbico.",
     "tiempo_recuperacion_restante": "0 horas (Recuperación completa)",
     "clima_sugerido": "Condiciones favorables para actividad al aire libre"
@@ -2859,8 +2859,13 @@
       "sueno_score": 85,
       "rhr": 48,
       "estres": 20,
-      "hrv": 50,
+      "hrv": 55,
       "min_intensidad": 0,
+      "sueno_fases": {
+        "profundo": "1h 20m",
+        "rem": "1h 45m",
+        "ligero": "3h 30m"
+      },
       "fuente_dispositivo": {
         "dispositivo": "Amazfit Helio Strap",
         "fuente_tipo": "amazfit",
@@ -4524,7 +4529,7 @@
       "sueno": 0.0,
       "rhr": 48,
       "vo2": 36.0,
-      "hrv": 50,
+      "hrv": 55,
       "estres": 20,
       "dias": [
         {
@@ -4534,8 +4539,13 @@
           "sueno_score": 85,
           "rhr": 48,
           "estres": 20,
-          "hrv": 50,
+          "hrv": 55,
           "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 20m",
+            "rem": "1h 45m",
+            "ligero": "3h 30m"
+          },
           "fuente_dispositivo": {
             "dispositivo": "Amazfit Helio Strap",
             "fuente_tipo": "amazfit",
@@ -8397,7 +8407,7 @@
       "sueno": 0.0,
       "rhr": 48,
       "vo2": 36.0,
-      "hrv": 50,
+      "hrv": 55,
       "estres": 20,
       "dias": [
         {
@@ -8407,8 +8417,13 @@
           "sueno_score": 85,
           "rhr": 48,
           "estres": 20,
-          "hrv": 50,
+          "hrv": 55,
           "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 20m",
+            "rem": "1h 45m",
+            "ligero": "3h 30m"
+          },
           "fuente_dispositivo": {
             "dispositivo": "Amazfit Helio Strap",
             "fuente_tipo": "amazfit",
