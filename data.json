@@ -1,6 +1,6 @@
 {
   "usuario": "Luis B.",
-  "ultima_actualizacion": "2026-12-30 08:30:12",
+  "ultima_actualizacion": "2026-12-31 08:30:11",
   "semana_actual": "2026-W53",
   "fuentes_metricas": {
     "sueno": {
@@ -66,11 +66,11 @@
     "nivel": "ÓPTIMA",
     "hrv_status": "Equilibrada (55 ms)",
     "recuperacion_horas": 0,
-    "sueno_calidad": "Reparador (6.13h)",
+    "sueno_calidad": "Reparador (3.47h)",
     "carga_aguda": "Equilibrada (Semana en curso)",
     "historial_reciente": "Trabajo consistente (29 sesiones esta semana)"
   },
-  "active_intelligence": "Semana en curso (2026-W53) con 52.394 pasos acumulados. con enfoque en recuperación activa y descanso regenerativo. Tu FC de reposo media semanal se sitúa en 48 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 7.1h/noche ha sostenido tu VFC promedio en 56 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
+  "active_intelligence": "Semana en curso (2026-W53) con 41.155 pasos acumulados. con enfoque en recuperación activa y descanso regenerativo. Tu FC de reposo media semanal se sitúa en 53 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 6.7h/noche ha sostenido tu VFC promedio en 56 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
   "body_battery": {
     "actual": 71,
     "cargado": 64,
@@ -104,7 +104,7 @@
     "factores_impacto": [
       {
         "nombre": "Sueño Nocturno (Amazfit Zepp)",
-        "subtitulo": "6.13h reparador (Score 85)",
+        "subtitulo": "3.47h reparador (Score 85)",
         "impacto": "+64 ↑",
         "es_recuperacion": true
       },
@@ -115,15 +115,15 @@
         "es_recuperacion": false
       }
     ],
-    "analisis_clinico": "Recarga nocturna estimada en +64 puntos impulsada por 6.13h de descanso profundo y una VFC de 55 ms. Alcanzaste un pico de 89/100 al despertar, situándote actualmente en 71/100 tras un drenaje de 18 puntos.",
+    "analisis_clinico": "Recarga nocturna estimada en +64 puntos impulsada por 3.47h de descanso profundo y una VFC de 55 ms. Alcanzaste un pico de 89/100 al despertar, situándote actualmente en 71/100 tras un drenaje de 18 puntos.",
     "fuente": "Amazfit Helio Strap (Fusión Bio-Energía)"
   },
   "metricas_clave": {
-    "fecha": "2026-12-30",
+    "fecha": "2026-12-31",
     "rhr": 48,
     "hrv": 55,
     "sueno_horas": 3.47,
-    "sueno_score": 44.0,
+    "sueno_score": 85,
     "sueno_fases": {
       "profundo": "1h 20m",
       "rem": "1h 45m",
@@ -131,9 +131,9 @@
     },
     "pasos": 53,
     "meta_pasos": 8000,
-    "pasos_semana": 52394,
+    "pasos_semana": 41155,
     "estres": 20,
-    "vo2max": 36.0,
+    "vo2max": 35.0,
     "min_intensidad": 0,
     "intensidad_semana": 0,
     "meta_intensidad": 150,
@@ -151,34 +151,34 @@
   },
   "morning_report": {
     "saludo": "¡Buenos días, Luis!",
-    "resumen_descanso": "Tu sueño ha sido reparador (6.13h) con un Body Battery al 71% de energía.",
+    "resumen_descanso": "Tu sueño ha sido reparador (3.47h) con un Body Battery al 71% de energía.",
     "estado_vfc": "VFC nocturna equilibrada en 55 ms dentro de tu rango basal habitual.",
     "prediccion_dia": "Disposición para el rendimiento: ÓPTIMA. Recomendado mantener caminata o entrenamiento aeróbico.",
     "tiempo_recuperacion_restante": "0 horas (Recuperación completa)",
     "clima_sugerido": "Condiciones favorables para actividad al aire libre"
   },
   "race_predictor": {
-    "vo2max": 36.0,
+    "vo2max": 35.0,
     "distancias": [
       {
         "prueba": "5K",
-        "tiempo": "32m 03s",
-        "ritmo": "6:25 min/km"
+        "tiempo": "33m 04s",
+        "ritmo": "6:37 min/km"
       },
       {
         "prueba": "10K",
-        "tiempo": "1h 07m 37s",
-        "ritmo": "6:46 min/km"
+        "tiempo": "1h 09m 46s",
+        "ritmo": "6:59 min/km"
       },
       {
         "prueba": "Media Maratón (21K)",
-        "tiempo": "2h 30m 58s",
-        "ritmo": "7:09 min/km"
+        "tiempo": "2h 35m 45s",
+        "ritmo": "7:23 min/km"
       },
       {
         "prueba": "Maratón (42K)",
-        "tiempo": "5h 20m 34s",
-        "ritmo": "7:36 min/km"
+        "tiempo": "5h 30m 45s",
+        "ritmo": "7:50 min/km"
       }
     ],
     "metodo": "Jack Daniels VDOT (estimación fisiológica real)"
@@ -451,7 +451,7 @@
   },
   "curva_fc_dias": {
     "hoy": {
-      "fecha": "2026-12-30",
+      "fecha": "2026-12-31",
       "puntos": [
         {
           "hora": "10:28",
@@ -701,399 +701,9 @@
       }
     },
     "ayer": {
-      "fecha": "2026-12-29",
-      "puntos": [
-        {
-          "hora": "17:22",
-          "bpm": 93,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "17:24",
-          "bpm": 92,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "17:30",
-          "bpm": 68,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "17:34",
-          "bpm": 59,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "17:38",
-          "bpm": 66,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "17:42",
-          "bpm": 89,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "17:44",
-          "bpm": 98,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "17:48",
-          "bpm": 78,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "17:54",
-          "bpm": 74,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "17:56",
-          "bpm": 83,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:00",
-          "bpm": 83,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:06",
-          "bpm": 91,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:08",
-          "bpm": 90,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:12",
-          "bpm": 71,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:16",
-          "bpm": 64,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:22",
-          "bpm": 77,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:24",
-          "bpm": 70,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:30",
-          "bpm": 68,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:32",
-          "bpm": 71,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:38",
-          "bpm": 94,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:42",
-          "bpm": 121,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:44",
-          "bpm": 110,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:50",
-          "bpm": 125,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:54",
-          "bpm": 126,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "18:58",
-          "bpm": 141,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:00",
-          "bpm": 128,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:04",
-          "bpm": 121,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:10",
-          "bpm": 141,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:12",
-          "bpm": 127,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:18",
-          "bpm": 135,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:20",
-          "bpm": 145,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:26",
-          "bpm": 146,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:28",
-          "bpm": 148,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:32",
-          "bpm": 110,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:36",
-          "bpm": 114,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:40",
-          "bpm": 105,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:44",
-          "bpm": 86,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:50",
-          "bpm": 89,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:52",
-          "bpm": 87,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "19:56",
-          "bpm": 73,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:00",
-          "bpm": 73,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:04",
-          "bpm": 71,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:08",
-          "bpm": 72,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:12",
-          "bpm": 71,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:18",
-          "bpm": 77,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:20",
-          "bpm": 73,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:26",
-          "bpm": 72,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:30",
-          "bpm": 86,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:32",
-          "bpm": 76,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:36",
-          "bpm": 68,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:40",
-          "bpm": 70,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:44",
-          "bpm": 69,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:48",
-          "bpm": 73,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:54",
-          "bpm": 69,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "20:56",
-          "bpm": 72,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:02",
-          "bpm": 68,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:04",
-          "bpm": 75,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:10",
-          "bpm": 66,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:14",
-          "bpm": 72,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:18",
-          "bpm": 78,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:22",
-          "bpm": 63,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:26",
-          "bpm": 68,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:28",
-          "bpm": 69,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:32",
-          "bpm": 76,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:38",
-          "bpm": 71,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:40",
-          "bpm": 72,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:46",
-          "bpm": 71,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:48",
-          "bpm": 67,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:54",
-          "bpm": 69,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "21:58",
-          "bpm": 75,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "22:00",
-          "bpm": 76,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "22:06",
-          "bpm": 69,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "22:08",
-          "bpm": 69,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "22:12",
-          "bpm": 67,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "22:18",
-          "bpm": 66,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "22:20",
-          "bpm": 86,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "22:26",
-          "bpm": 80,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        }
-      ],
-      "stats": {
-        "min": 56,
-        "max": 148,
-        "rhr": 68
-      }
+      "fecha": "2026-12-30",
+      "puntos": [],
+      "stats": {}
     }
   },
   "actividades": [
@@ -2583,32 +2193,6 @@
   },
   "desglose_diario": [
     {
-      "fecha": "2026-12-19",
-      "pasos": 11292,
-      "sueno": 7.3,
-      "sueno_score": 84,
-      "rhr": 0,
-      "estres": 20,
-      "hrv": 55,
-      "min_intensidad": 0,
-      "sueno_fases": {
-        "profundo": "1h 27m",
-        "rem": "2h 17m",
-        "ligero": "3h 29m"
-      },
-      "fuente_dispositivo": {
-        "dispositivo": "Amazfit Helio Strap",
-        "fuente_tipo": "amazfit",
-        "badge_nombre": "Amazfit Helio",
-        "badge_icono": "activity",
-        "badge_color": "purple",
-        "sueno_fuente": "Amazfit Helio Strap (Zepp)",
-        "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
-        "hrv_fuente": "Amazfit BioTracker (Zepp)",
-        "rhr_fuente": "Amazfit Helio Strap"
-      }
-    },
-    {
       "fecha": "2026-12-20",
       "pasos": 2487,
       "sueno": 7.5,
@@ -2820,6 +2404,32 @@
       "fecha": "2026-12-29",
       "pasos": 0,
       "sueno": 6.13,
+      "sueno_score": 85,
+      "rhr": 48,
+      "estres": 20,
+      "hrv": 55,
+      "min_intensidad": 0,
+      "sueno_fases": {
+        "profundo": "1h 20m",
+        "rem": "1h 45m",
+        "ligero": "3h 30m"
+      },
+      "fuente_dispositivo": {
+        "dispositivo": "Amazfit Helio Strap",
+        "fuente_tipo": "amazfit",
+        "badge_nombre": "Amazfit Helio",
+        "badge_icono": "activity",
+        "badge_color": "purple",
+        "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+        "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+        "hrv_fuente": "Amazfit BioTracker (Zepp)",
+        "rhr_fuente": "Amazfit Helio Strap"
+      }
+    },
+    {
+      "fecha": "2026-12-30",
+      "pasos": 53,
+      "sueno": 3.47,
       "sueno_score": 85,
       "rhr": 48,
       "estres": 20,
@@ -4489,10 +4099,10 @@
     },
     {
       "semana": "2026-W53",
-      "pasos": 0,
-      "sueno": 6.1,
+      "pasos": 53,
+      "sueno": 5.2,
       "rhr": 48,
-      "vo2": 36.0,
+      "vo2": 35.0,
       "hrv": 55,
       "estres": 44,
       "dias": [
@@ -4526,6 +4136,32 @@
           "fecha": "2026-12-29",
           "pasos": 0,
           "sueno": 6.13,
+          "sueno_score": 85,
+          "rhr": 48,
+          "estres": 20,
+          "hrv": 55,
+          "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 20m",
+            "rem": "1h 45m",
+            "ligero": "3h 30m"
+          },
+          "fuente_dispositivo": {
+            "dispositivo": "Amazfit Helio Strap",
+            "fuente_tipo": "amazfit",
+            "badge_nombre": "Amazfit Helio",
+            "badge_icono": "activity",
+            "badge_color": "purple",
+            "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+            "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+            "hrv_fuente": "Amazfit BioTracker (Zepp)",
+            "rhr_fuente": "Amazfit Helio Strap"
+          }
+        },
+        {
+          "fecha": "2026-12-30",
+          "pasos": 53,
+          "sueno": 3.47,
           "sueno_score": 85,
           "rhr": 48,
           "estres": 20,
@@ -8713,10 +8349,10 @@
     },
     "2026-W53": {
       "semana": "2026-W53",
-      "pasos": 0,
-      "sueno": 6.1,
+      "pasos": 53,
+      "sueno": 5.2,
       "rhr": 48,
-      "vo2": 36.0,
+      "vo2": 35.0,
       "hrv": 55,
       "estres": 44,
       "dias": [
@@ -8750,6 +8386,32 @@
           "fecha": "2026-12-29",
           "pasos": 0,
           "sueno": 6.13,
+          "sueno_score": 85,
+          "rhr": 48,
+          "estres": 20,
+          "hrv": 55,
+          "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 20m",
+            "rem": "1h 45m",
+            "ligero": "3h 30m"
+          },
+          "fuente_dispositivo": {
+            "dispositivo": "Amazfit Helio Strap",
+            "fuente_tipo": "amazfit",
+            "badge_nombre": "Amazfit Helio",
+            "badge_icono": "activity",
+            "badge_color": "purple",
+            "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+            "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+            "hrv_fuente": "Amazfit BioTracker (Zepp)",
+            "rhr_fuente": "Amazfit Helio Strap"
+          }
+        },
+        {
+          "fecha": "2026-12-30",
+          "pasos": 53,
+          "sueno": 3.47,
           "sueno_score": 85,
           "rhr": 48,
           "estres": 20,
@@ -11201,10 +10863,10 @@
       "titulo": "Objetivo Semanal de Pasos",
       "subtitulo": "Volumen Aeróbico Base",
       "descripcion": "Mantener al menos 50.000 pasos semanales para optimizar la sensibilidad a la insulina y el gasto energético basal.",
-      "progreso": 52394,
+      "progreso": 41155,
       "meta": 50000,
       "unidad": "pasos",
-      "estado": "¡SUPERADO! 🔥 (105%)",
+      "estado": "¡SUPERADO! 🔥 (82%)",
       "color": "#10B981",
       "icono": "footprints",
       "plazo": "Cierra hoy 23:59",
@@ -11243,7 +10905,7 @@
       "titulo": "Consistencia de Sueño (>7h) & VFC",
       "subtitulo": "Regeneración Celular & Sistema Inmune",
       "descripcion": "Dormir más de 7 horas en al menos 5 noches para estabilizar el sistema nervioso autónomo y mantener la VFC >50 ms.",
-      "progreso": 5,
+      "progreso": 4,
       "meta": 5,
       "unidad": "noches >7h",
       "estado": "Cerca del objetivo (Excelente consistencia)",
@@ -11259,7 +10921,7 @@
     "texto": "🟡 **Estado: Desentrenamiento aeróbico con recuperación óptima**\n\n**Análisis semanal:**\nTu recuperación es excelente: sueño sólido (85), estrés bajo (20), HRV estable (55) y Body Battery en 64 con fatiga baja. Sin embargo, el ACWR está en 0.0 (0 min de intensidad) porque solo has registrado fuerza y actividad cotidiana (~9.000 pasos/día), lo que te sitúa en desentrenamiento cardiovascular.\n*Diario personal:* Sin entradas registradas esta semana para contrastar sensaciones.\n\n**Plan para los próximos 7 días:**\nRetoma el estímulo aeróbico de forma progresiva: realiza **3 sesiones de carrera suave o caminata rápida en pendiente (Z2)** de 35-45 minutos en días alternos, manteniendo 2 sesiones de fuerza ligera. Evita series o ritmos altos esta semana hasta estabilizar la carga aguda."
   },
   "acwr": {
-    "fecha": "2026-12-30",
+    "fecha": "2026-12-31",
     "carga_aguda_min_dia": 0.0,
     "carga_cronica_min_dia": 1,
     "ratio_acwr": 0.0,
@@ -11268,13 +10930,35 @@
     "fatiga": {
       "nivel": "MEDIA",
       "motivos": [
-        "RHR +14 lpm sobre base"
+        "RHR +15 lpm sobre base"
       ],
       "mensaje": "Todo en verde. Sin señales de alarma."
     },
-    "dias_usados": 56
+    "dias_usados": 57
   },
   "actividades_recientes": [
+    {
+      "id": "i229976717",
+      "fecha": "2026-12-30 15:54",
+      "nombre": "Afternoon Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 4.0,
+      "calorias": 24,
+      "fc_media": 102,
+      "fc_max": 112,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
+    {
+      "id": "i229764966",
+      "fecha": "2026-12-30 09:04",
+      "nombre": "Morning Entrenamiento",
+      "tipo": "Workout",
+      "duracion_min": 3.0,
+      "calorias": 16,
+      "fc_media": 103,
+      "fc_max": 107,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
     {
       "id": "i229676567",
       "fecha": "2026-12-29 23:00",
@@ -11681,76 +11365,9 @@
       "fc_media": 101,
       "fc_max": 114,
       "fuente": "Intervals.icu (Zepp/Strava)"
-    },
-    {
-      "id": "i226711924",
-      "fecha": "2026-12-16 08:50",
-      "nombre": "Entrenamiento matutino",
-      "tipo": "Workout",
-      "duracion_min": 3.0,
-      "calorias": 14,
-      "fc_media": 103,
-      "fc_max": 118,
-      "fuente": "Intervals.icu (Zepp/Strava)"
     }
   ],
   "wellness_intervals": [
-    {
-      "id": "2026-12-16",
-      "ctl": 1.2639312,
-      "atl": 13.131359,
-      "rampRate": 0.36788452,
-      "ctlLoad": 0.0,
-      "atlLoad": 1.0,
-      "sportInfo": [
-        {
-          "type": "Ride",
-          "eftp": 148.0,
-          "wPrime": 11003.0,
-          "pMax": 227.78699
-        }
-      ],
-      "updated": "2026-12-23T07:59:47.134+00:00",
-      "weight": null,
-      "restingHR": 53,
-      "hrv": 44.0,
-      "hrvSDNN": null,
-      "menstrualPhase": null,
-      "menstrualPhasePredicted": null,
-      "kcalConsumed": null,
-      "sleepSecs": 22380,
-      "sleepScore": 63.0,
-      "sleepQuality": 3,
-      "avgSleepingHR": null,
-      "soreness": null,
-      "fatigue": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "spO2": null,
-      "systolic": null,
-      "diastolic": null,
-      "hydration": null,
-      "hydrationVolume": null,
-      "readiness": null,
-      "baevskySI": null,
-      "bloodGlucose": null,
-      "lactate": null,
-      "bodyFat": null,
-      "abdomen": null,
-      "vo2max": null,
-      "comments": null,
-      "steps": 5955,
-      "floorsClimbed": null,
-      "respiration": null,
-      "carbohydrates": null,
-      "protein": null,
-      "fatTotal": null,
-      "locked": null,
-      "tempWeight": true,
-      "tempRestingHR": false
-    },
     {
       "id": "2026-12-17",
       "ctl": 1.234193,
@@ -12482,10 +12099,10 @@
     {
       "id": "2026-12-30",
       "ctl": 2.3640273,
-      "atl": 16.52855,
+      "atl": 16.927916,
       "rampRate": 0.16837072,
       "ctlLoad": 0.0,
-      "atlLoad": 0.0,
+      "atlLoad": 3.0,
       "sportInfo": [
         {
           "type": "Ride",
@@ -12494,17 +12111,17 @@
           "pMax": 242.0
         }
       ],
-      "updated": "2026-12-30T03:40:53.424+00:00",
+      "updated": "2026-12-30T19:39:42.749+00:00",
       "weight": null,
-      "restingHR": null,
+      "restingHR": 53,
       "hrv": null,
       "hrvSDNN": null,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 12480,
-      "sleepScore": 44.0,
-      "sleepQuality": 4,
+      "sleepSecs": 22980,
+      "sleepScore": 69.0,
+      "sleepQuality": 3,
       "avgSleepingHR": null,
       "soreness": null,
       "fatigue": null,
@@ -12525,7 +12142,63 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 53,
+      "steps": 8643,
+      "floorsClimbed": null,
+      "respiration": null,
+      "carbohydrates": null,
+      "protein": null,
+      "fatTotal": null,
+      "locked": null,
+      "tempWeight": true,
+      "tempRestingHR": false
+    },
+    {
+      "id": "2026-12-31",
+      "ctl": 2.3084056,
+      "atl": 14.674436,
+      "rampRate": 0.16440916,
+      "ctlLoad": 0.0,
+      "atlLoad": 0.0,
+      "sportInfo": [
+        {
+          "type": "Ride",
+          "eftp": 148.0,
+          "wPrime": 11003.0,
+          "pMax": 242.0
+        }
+      ],
+      "updated": "2026-12-30T15:11:15.173+00:00",
+      "weight": null,
+      "restingHR": null,
+      "hrv": null,
+      "hrvSDNN": null,
+      "menstrualPhase": null,
+      "menstrualPhasePredicted": null,
+      "kcalConsumed": null,
+      "sleepSecs": null,
+      "sleepScore": null,
+      "sleepQuality": null,
+      "avgSleepingHR": null,
+      "soreness": null,
+      "fatigue": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "spO2": null,
+      "systolic": null,
+      "diastolic": null,
+      "hydration": null,
+      "hydrationVolume": null,
+      "readiness": null,
+      "baevskySI": null,
+      "bloodGlucose": null,
+      "lactate": null,
+      "bodyFat": null,
+      "abdomen": null,
+      "vo2max": null,
+      "comments": null,
+      "steps": null,
       "floorsClimbed": null,
       "respiration": null,
       "carbohydrates": null,
