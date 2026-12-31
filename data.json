@@ -1,6 +1,6 @@
 {
   "usuario": "Luis B.",
-  "ultima_actualizacion": "2026-12-31 08:30:11",
+  "ultima_actualizacion": "2026-12-31 08:33:32",
   "semana_actual": "2026-W53",
   "fuentes_metricas": {
     "sueno": {
@@ -70,7 +70,7 @@
     "carga_aguda": "Equilibrada (Semana en curso)",
     "historial_reciente": "Trabajo consistente (29 sesiones esta semana)"
   },
-  "active_intelligence": "Semana en curso (2026-W53) con 41.155 pasos acumulados. con enfoque en recuperación activa y descanso regenerativo. Tu FC de reposo media semanal se sitúa en 53 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 6.7h/noche ha sostenido tu VFC promedio en 56 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
+  "active_intelligence": "Semana en curso (2026-W53) con 38.721 pasos acumulados. con enfoque en recuperación activa y descanso regenerativo. Tu FC de reposo media semanal se sitúa en 53 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 6.3h/noche ha sostenido tu VFC promedio en 55 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
   "body_battery": {
     "actual": 71,
     "cargado": 64,
@@ -131,7 +131,7 @@
     },
     "pasos": 53,
     "meta_pasos": 8000,
-    "pasos_semana": 41155,
+    "pasos_semana": 38721,
     "estres": 20,
     "vo2max": 35.0,
     "min_intensidad": 0,
@@ -2193,32 +2193,6 @@
   },
   "desglose_diario": [
     {
-      "fecha": "2026-12-20",
-      "pasos": 2487,
-      "sueno": 7.5,
-      "sueno_score": 87,
-      "rhr": 46,
-      "estres": 20,
-      "hrv": 62,
-      "min_intensidad": 0,
-      "sueno_fases": {
-        "profundo": "1h 11m",
-        "rem": "2h 05m",
-        "ligero": "4h 11m"
-      },
-      "fuente_dispositivo": {
-        "dispositivo": "Amazfit Helio Strap",
-        "fuente_tipo": "amazfit",
-        "badge_nombre": "Amazfit Helio",
-        "badge_icono": "activity",
-        "badge_color": "purple",
-        "sueno_fuente": "Amazfit Helio Strap (Zepp)",
-        "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
-        "hrv_fuente": "Amazfit BioTracker (Zepp)",
-        "rhr_fuente": "Amazfit Helio Strap"
-      }
-    },
-    {
       "fecha": "2026-12-21",
       "pasos": 5068,
       "sueno": 6.1,
@@ -2428,6 +2402,32 @@
     },
     {
       "fecha": "2026-12-30",
+      "pasos": 53,
+      "sueno": 3.47,
+      "sueno_score": 85,
+      "rhr": 48,
+      "estres": 20,
+      "hrv": 55,
+      "min_intensidad": 0,
+      "sueno_fases": {
+        "profundo": "1h 20m",
+        "rem": "1h 45m",
+        "ligero": "3h 30m"
+      },
+      "fuente_dispositivo": {
+        "dispositivo": "Amazfit Helio Strap",
+        "fuente_tipo": "amazfit",
+        "badge_nombre": "Amazfit Helio",
+        "badge_icono": "activity",
+        "badge_color": "purple",
+        "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+        "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+        "hrv_fuente": "Amazfit BioTracker (Zepp)",
+        "rhr_fuente": "Amazfit Helio Strap"
+      }
+    },
+    {
+      "fecha": "2026-12-31",
       "pasos": 53,
       "sueno": 3.47,
       "sueno_score": 85,
@@ -4099,8 +4099,8 @@
     },
     {
       "semana": "2026-W53",
-      "pasos": 53,
-      "sueno": 5.2,
+      "pasos": 106,
+      "sueno": 4.8,
       "rhr": 48,
       "vo2": 35.0,
       "hrv": 55,
@@ -4160,6 +4160,32 @@
         },
         {
           "fecha": "2026-12-30",
+          "pasos": 53,
+          "sueno": 3.47,
+          "sueno_score": 85,
+          "rhr": 48,
+          "estres": 20,
+          "hrv": 55,
+          "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 20m",
+            "rem": "1h 45m",
+            "ligero": "3h 30m"
+          },
+          "fuente_dispositivo": {
+            "dispositivo": "Amazfit Helio Strap",
+            "fuente_tipo": "amazfit",
+            "badge_nombre": "Amazfit Helio",
+            "badge_icono": "activity",
+            "badge_color": "purple",
+            "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+            "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+            "hrv_fuente": "Amazfit BioTracker (Zepp)",
+            "rhr_fuente": "Amazfit Helio Strap"
+          }
+        },
+        {
+          "fecha": "2026-12-31",
           "pasos": 53,
           "sueno": 3.47,
           "sueno_score": 85,
@@ -8349,8 +8375,8 @@
     },
     "2026-W53": {
       "semana": "2026-W53",
-      "pasos": 53,
-      "sueno": 5.2,
+      "pasos": 106,
+      "sueno": 4.8,
       "rhr": 48,
       "vo2": 35.0,
       "hrv": 55,
@@ -8410,6 +8436,32 @@
         },
         {
           "fecha": "2026-12-30",
+          "pasos": 53,
+          "sueno": 3.47,
+          "sueno_score": 85,
+          "rhr": 48,
+          "estres": 20,
+          "hrv": 55,
+          "min_intensidad": 0,
+          "sueno_fases": {
+            "profundo": "1h 20m",
+            "rem": "1h 45m",
+            "ligero": "3h 30m"
+          },
+          "fuente_dispositivo": {
+            "dispositivo": "Amazfit Helio Strap",
+            "fuente_tipo": "amazfit",
+            "badge_nombre": "Amazfit Helio",
+            "badge_icono": "activity",
+            "badge_color": "purple",
+            "sueno_fuente": "Amazfit Helio Strap (Zepp)",
+            "pasos_fuente": "Amazfit Helio Strap (HealthKit)",
+            "hrv_fuente": "Amazfit BioTracker (Zepp)",
+            "rhr_fuente": "Amazfit Helio Strap"
+          }
+        },
+        {
+          "fecha": "2026-12-31",
           "pasos": 53,
           "sueno": 3.47,
           "sueno_score": 85,
@@ -10863,10 +10915,10 @@
       "titulo": "Objetivo Semanal de Pasos",
       "subtitulo": "Volumen Aeróbico Base",
       "descripcion": "Mantener al menos 50.000 pasos semanales para optimizar la sensibilidad a la insulina y el gasto energético basal.",
-      "progreso": 41155,
+      "progreso": 38721,
       "meta": 50000,
       "unidad": "pasos",
-      "estado": "¡SUPERADO! 🔥 (82%)",
+      "estado": "¡SUPERADO! 🔥 (77%)",
       "color": "#10B981",
       "icono": "footprints",
       "plazo": "Cierra hoy 23:59",
@@ -10905,7 +10957,7 @@
       "titulo": "Consistencia de Sueño (>7h) & VFC",
       "subtitulo": "Regeneración Celular & Sistema Inmune",
       "descripcion": "Dormir más de 7 horas en al menos 5 noches para estabilizar el sistema nervioso autónomo y mantener la VFC >50 ms.",
-      "progreso": 4,
+      "progreso": 3,
       "meta": 5,
       "unidad": "noches >7h",
       "estado": "Cerca del objetivo (Excelente consistencia)",
@@ -10934,7 +10986,7 @@
       ],
       "mensaje": "Todo en verde. Sin señales de alarma."
     },
-    "dias_usados": 57
+    "dias_usados": 58
   },
   "actividades_recientes": [
     {
