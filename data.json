@@ -1,6 +1,6 @@
 {
   "usuario": "Luis B.",
-  "ultima_actualizacion": "2027-01-02 08:30:12",
+  "ultima_actualizacion": "2027-01-02 12:29:35",
   "semana_actual": "2026-W53",
   "fuentes_metricas": {
     "sueno": {
@@ -68,9 +68,9 @@
     "recuperacion_horas": 0,
     "sueno_calidad": "Reparador (6.37h)",
     "carga_aguda": "Equilibrada (Semana en curso)",
-    "historial_reciente": "Trabajo consistente (30 sesiones esta semana)"
+    "historial_reciente": "Trabajo consistente (31 sesiones esta semana)"
   },
-  "active_intelligence": "Semana en curso (2026-W53) con 67.489 pasos acumulados. priorizando la preservación de masa muscular y fuerza. Tu FC de reposo media semanal se sitúa en 55 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 6.7h/noche ha sostenido tu VFC promedio en 55 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
+  "active_intelligence": "Semana en curso (2026-W53) con 67.602 pasos acumulados. priorizando la preservación de masa muscular y fuerza. Tu FC de reposo media semanal se sitúa en 55 ppm con estrés basal bajo/controlado. evidenciando un tono parasimpático robusto. Tu descanso medio de 6.7h/noche ha sostenido tu VFC promedio en 55 ms. manteniendo una óptima capacidad adaptativa neuromuscular.",
   "body_battery": {
     "actual": 67,
     "cargado": 60,
@@ -122,7 +122,7 @@
     "fecha": "2027-01-02",
     "rhr": 55,
     "hrv": 55,
-    "sueno_horas": 6.37,
+    "sueno_horas": 8.54,
     "sueno_score": 85,
     "sueno_fases": {
       "profundo": "1h 20m",
@@ -131,9 +131,9 @@
     },
     "pasos": 5,
     "meta_pasos": 8000,
-    "pasos_semana": 67489,
+    "pasos_semana": 67602,
     "estres": 20,
-    "vo2max": 35.0,
+    "vo2max": 36.0,
     "min_intensidad": 0,
     "intensidad_semana": 0,
     "meta_intensidad": 150,
@@ -158,27 +158,27 @@
     "clima_sugerido": "Condiciones favorables para actividad al aire libre"
   },
   "race_predictor": {
-    "vo2max": 35.0,
+    "vo2max": 36.0,
     "distancias": [
       {
         "prueba": "5K",
-        "tiempo": "33m 04s",
-        "ritmo": "6:37 min/km"
+        "tiempo": "32m 03s",
+        "ritmo": "6:25 min/km"
       },
       {
         "prueba": "10K",
-        "tiempo": "1h 09m 46s",
-        "ritmo": "6:59 min/km"
+        "tiempo": "1h 07m 37s",
+        "ritmo": "6:46 min/km"
       },
       {
         "prueba": "Media Maratón (21K)",
-        "tiempo": "2h 35m 45s",
-        "ritmo": "7:23 min/km"
+        "tiempo": "2h 30m 58s",
+        "ritmo": "7:09 min/km"
       },
       {
         "prueba": "Maratón (42K)",
-        "tiempo": "5h 30m 45s",
-        "ritmo": "7:50 min/km"
+        "tiempo": "5h 20m 34s",
+        "ritmo": "7:36 min/km"
       }
     ],
     "metodo": "Jack Daniels VDOT (estimación fisiológica real)"
@@ -204,255 +204,310 @@
   },
   "curva_fc_24h": [
     {
+      "hora": "10:26",
+      "bpm": 91,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
       "hora": "10:28",
       "bpm": 92,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:30",
-      "bpm": 92,
+      "bpm": 88,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:32",
-      "bpm": 92,
+      "bpm": 85,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:34",
-      "bpm": 91,
+      "bpm": 85,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:36",
-      "bpm": 69,
+      "bpm": 89,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:38",
-      "bpm": 66,
+      "bpm": 93,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:40",
-      "bpm": 74,
+      "bpm": 77,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:42",
-      "bpm": 80,
+      "bpm": 73,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:44",
-      "bpm": 79,
+      "bpm": 76,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:46",
-      "bpm": 79,
+      "bpm": 69,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:48",
-      "bpm": 71,
+      "bpm": 66,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:50",
-      "bpm": 75,
+      "bpm": 79,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:52",
-      "bpm": 65,
+      "bpm": 84,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:54",
-      "bpm": 59,
+      "bpm": 75,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:56",
-      "bpm": 60,
+      "bpm": 64,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "10:58",
-      "bpm": 62,
+      "bpm": 63,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:00",
-      "bpm": 67,
+      "bpm": 69,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:02",
-      "bpm": 69,
+      "bpm": 70,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:04",
-      "bpm": 67,
+      "bpm": 65,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:06",
-      "bpm": 69,
+      "bpm": 68,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:08",
-      "bpm": 71,
+      "bpm": 78,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:10",
-      "bpm": 71,
+      "bpm": 90,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:12",
-      "bpm": 102,
+      "bpm": 114,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:14",
-      "bpm": 130,
+      "bpm": 121,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:16",
-      "bpm": 136,
+      "bpm": 126,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:18",
-      "bpm": 121,
+      "bpm": 105,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:20",
-      "bpm": 135,
+      "bpm": 99,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:22",
-      "bpm": 121,
+      "bpm": 93,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:24",
-      "bpm": 128,
+      "bpm": 108,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "11:26",
-      "bpm": 133,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:28",
-      "bpm": 133,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:30",
-      "bpm": 141,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:32",
-      "bpm": 142,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:34",
-      "bpm": 132,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:36",
-      "bpm": 144,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:38",
-      "bpm": 123,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:40",
-      "bpm": 150,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:42",
-      "bpm": 147,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:44",
-      "bpm": 144,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:46",
-      "bpm": 143,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:48",
-      "bpm": 142,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:50",
-      "bpm": 109,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:52",
-      "bpm": 115,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:54",
-      "bpm": 133,
-      "source": "Garmin Fénix 7 Solar (Continuo Real)"
-    },
-    {
-      "hora": "11:56",
       "bpm": 122,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
+      "hora": "11:28",
+      "bpm": 120,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:30",
+      "bpm": 104,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:32",
+      "bpm": 107,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:34",
+      "bpm": 114,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:36",
+      "bpm": 125,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:38",
+      "bpm": 129,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:40",
+      "bpm": 126,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:42",
+      "bpm": 133,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:44",
+      "bpm": 137,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:46",
+      "bpm": 125,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:48",
+      "bpm": 129,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:50",
+      "bpm": 128,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:52",
+      "bpm": 124,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:54",
+      "bpm": 105,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "11:56",
+      "bpm": 118,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
       "hora": "11:58",
-      "bpm": 113,
+      "bpm": 124,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "12:00",
-      "bpm": 102,
+      "bpm": 117,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     },
     {
       "hora": "12:02",
-      "bpm": 105,
+      "bpm": 98,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "12:04",
+      "bpm": 109,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "12:06",
+      "bpm": 103,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "12:08",
+      "bpm": 97,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "12:10",
+      "bpm": 101,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "12:12",
+      "bpm": 91,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "12:14",
+      "bpm": 82,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "12:16",
+      "bpm": 79,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "12:18",
+      "bpm": 75,
+      "source": "Garmin Fénix 7 Solar (Continuo Real)"
+    },
+    {
+      "hora": "12:20",
+      "bpm": 78,
       "source": "Garmin Fénix 7 Solar (Continuo Real)"
     }
   ],
   "curva_fc_24h_stats": {
-    "min": 59,
-    "max": 150,
-    "rhr": 65
+    "min": 63,
+    "max": 137,
+    "rhr": 66
   },
   "curva_fc_dias": {
     "hoy": {
       "fecha": "2027-01-02",
       "puntos": [
+        {
+          "hora": "10:26",
+          "bpm": 91,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
         {
           "hora": "10:28",
           "bpm": 92,
@@ -460,244 +515,289 @@
         },
         {
           "hora": "10:30",
-          "bpm": 92,
+          "bpm": 88,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:32",
-          "bpm": 92,
+          "bpm": 85,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:34",
-          "bpm": 91,
+          "bpm": 85,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:36",
-          "bpm": 69,
+          "bpm": 89,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:38",
-          "bpm": 66,
+          "bpm": 93,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:40",
-          "bpm": 74,
+          "bpm": 77,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:42",
-          "bpm": 80,
+          "bpm": 73,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:44",
-          "bpm": 79,
+          "bpm": 76,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:46",
-          "bpm": 79,
+          "bpm": 69,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:48",
-          "bpm": 71,
+          "bpm": 66,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:50",
-          "bpm": 75,
+          "bpm": 79,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:52",
-          "bpm": 65,
+          "bpm": 84,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:54",
-          "bpm": 59,
+          "bpm": 75,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:56",
-          "bpm": 60,
+          "bpm": 64,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "10:58",
-          "bpm": 62,
+          "bpm": 63,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:00",
-          "bpm": 67,
+          "bpm": 69,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:02",
-          "bpm": 69,
+          "bpm": 70,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:04",
-          "bpm": 67,
+          "bpm": 65,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:06",
-          "bpm": 69,
+          "bpm": 68,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:08",
-          "bpm": 71,
+          "bpm": 78,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:10",
-          "bpm": 71,
+          "bpm": 90,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:12",
-          "bpm": 102,
+          "bpm": 114,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:14",
-          "bpm": 130,
+          "bpm": 121,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:16",
-          "bpm": 136,
+          "bpm": 126,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:18",
-          "bpm": 121,
+          "bpm": 105,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:20",
-          "bpm": 135,
+          "bpm": 99,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:22",
-          "bpm": 121,
+          "bpm": 93,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:24",
-          "bpm": 128,
+          "bpm": 108,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "11:26",
-          "bpm": 133,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:28",
-          "bpm": 133,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:30",
-          "bpm": 141,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:32",
-          "bpm": 142,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:34",
-          "bpm": 132,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:36",
-          "bpm": 144,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:38",
-          "bpm": 123,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:40",
-          "bpm": 150,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:42",
-          "bpm": 147,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:44",
-          "bpm": 144,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:46",
-          "bpm": 143,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:48",
-          "bpm": 142,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:50",
-          "bpm": 109,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:52",
-          "bpm": 115,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:54",
-          "bpm": 133,
-          "source": "Garmin Fénix 7 Solar (Continuo Real)"
-        },
-        {
-          "hora": "11:56",
           "bpm": 122,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
+          "hora": "11:28",
+          "bpm": 120,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:30",
+          "bpm": 104,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:32",
+          "bpm": 107,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:34",
+          "bpm": 114,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:36",
+          "bpm": 125,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:38",
+          "bpm": 129,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:40",
+          "bpm": 126,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:42",
+          "bpm": 133,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:44",
+          "bpm": 137,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:46",
+          "bpm": 125,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:48",
+          "bpm": 129,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:50",
+          "bpm": 128,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:52",
+          "bpm": 124,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:54",
+          "bpm": 105,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "11:56",
+          "bpm": 118,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
           "hora": "11:58",
-          "bpm": 113,
+          "bpm": 124,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "12:00",
-          "bpm": 102,
+          "bpm": 117,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         },
         {
           "hora": "12:02",
-          "bpm": 105,
+          "bpm": 98,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:04",
+          "bpm": 109,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:06",
+          "bpm": 103,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:08",
+          "bpm": 97,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:10",
+          "bpm": 101,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:12",
+          "bpm": 91,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:14",
+          "bpm": 82,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:16",
+          "bpm": 79,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:18",
+          "bpm": 75,
+          "source": "Garmin Fénix 7 Solar (Continuo Real)"
+        },
+        {
+          "hora": "12:20",
+          "bpm": 78,
           "source": "Garmin Fénix 7 Solar (Continuo Real)"
         }
       ],
       "stats": {
-        "min": 59,
-        "max": 150,
-        "rhr": 65
+        "min": 63,
+        "max": 137,
+        "rhr": 66
       }
     },
     "ayer": {
@@ -726,6 +826,17 @@
       "fc_media_max": "116.0 (Máx 160.0)",
       "hr_recovery": "-3 ppm (⚠️)",
       "calorias": 341,
+      "has_gps": false,
+      "gps": null
+    },
+    {
+      "fecha": "2027-01-02",
+      "nombre": "Fuerza",
+      "duracion": "56m 31s",
+      "distancia": "-",
+      "fc_media_max": "117.0 (Máx 155.0)",
+      "hr_recovery": "-13 ppm (⚠️)",
+      "calorias": 353,
       "has_gps": false,
       "gps": null
     },
@@ -2439,7 +2550,7 @@
     },
     {
       "fecha": "2026-12-31",
-      "pasos": 8896,
+      "pasos": 9009,
       "sueno": 6.37,
       "sueno_score": 85,
       "rhr": 55,
@@ -4110,12 +4221,12 @@
     },
     {
       "semana": "2026-W53",
-      "pasos": 28874,
+      "pasos": 28987,
       "sueno": 5.7,
       "rhr": 54,
-      "vo2": 35.0,
+      "vo2": 36.0,
       "hrv": 55,
-      "estres": 45,
+      "estres": 41,
       "dias": [
         {
           "fecha": "2026-12-28",
@@ -4197,7 +4308,7 @@
         },
         {
           "fecha": "2026-12-31",
-          "pasos": 8896,
+          "pasos": 9009,
           "sueno": 6.37,
           "sueno_score": 85,
           "rhr": 55,
@@ -4242,6 +4353,17 @@
           "fc_media_max": "116.0 (Máx 160.0)",
           "hr_recovery": "-3 ppm (⚠️)",
           "calorias": 341,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2027-01-02",
+          "nombre": "Fuerza",
+          "duracion": "56m 31s",
+          "distancia": "-",
+          "fc_media_max": "117.0 (Máx 155.0)",
+          "hr_recovery": "-13 ppm (⚠️)",
+          "calorias": 353,
           "has_gps": false,
           "gps": null
         },
@@ -8397,12 +8519,12 @@
     },
     "2026-W53": {
       "semana": "2026-W53",
-      "pasos": 28874,
+      "pasos": 28987,
       "sueno": 5.7,
       "rhr": 54,
-      "vo2": 35.0,
+      "vo2": 36.0,
       "hrv": 55,
-      "estres": 45,
+      "estres": 41,
       "dias": [
         {
           "fecha": "2026-12-28",
@@ -8484,7 +8606,7 @@
         },
         {
           "fecha": "2026-12-31",
-          "pasos": 8896,
+          "pasos": 9009,
           "sueno": 6.37,
           "sueno_score": 85,
           "rhr": 55,
@@ -8529,6 +8651,17 @@
           "fc_media_max": "116.0 (Máx 160.0)",
           "hr_recovery": "-3 ppm (⚠️)",
           "calorias": 341,
+          "has_gps": false,
+          "gps": null
+        },
+        {
+          "fecha": "2027-01-02",
+          "nombre": "Fuerza",
+          "duracion": "56m 31s",
+          "distancia": "-",
+          "fc_media_max": "117.0 (Máx 155.0)",
+          "hr_recovery": "-13 ppm (⚠️)",
+          "calorias": 353,
           "has_gps": false,
           "gps": null
         },
@@ -10948,7 +11081,7 @@
       "titulo": "Objetivo Semanal de Pasos",
       "subtitulo": "Volumen Aeróbico Base",
       "descripcion": "Mantener al menos 50.000 pasos semanales para optimizar la sensibilidad a la insulina y el gasto energético basal.",
-      "progreso": 67489,
+      "progreso": 67602,
       "meta": 50000,
       "unidad": "pasos",
       "estado": "¡SUPERADO! 🔥 (135%)",
@@ -11022,6 +11155,17 @@
     "dias_usados": 58
   },
   "actividades_recientes": [
+    {
+      "id": "21554871374",
+      "fecha": "2027-01-02 11:08",
+      "nombre": null,
+      "tipo": null,
+      "duracion_min": 0.0,
+      "calorias": null,
+      "fc_media": null,
+      "fc_max": null,
+      "fuente": "Intervals.icu (Zepp/Strava)"
+    },
     {
       "id": "i230639348",
       "fecha": "2027-01-01 02:47",
@@ -11468,15 +11612,15 @@
           "pMax": 227.78699
         }
       ],
-      "updated": "2026-12-23T07:59:47.134+00:00",
+      "updated": "2027-01-02T11:26:31.362+00:00",
       "weight": null,
       "restingHR": 53,
       "hrv": 48.0,
-      "hrvSDNN": null,
+      "hrvSDNN": 55.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 26160,
+      "sleepSecs": 26132,
       "sleepScore": 69.0,
       "sleepQuality": 3,
       "avgSleepingHR": null,
@@ -11486,7 +11630,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 97.20168,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -11499,9 +11643,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 11116,
+      "steps": 11292,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 12.5,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -11524,15 +11668,15 @@
           "pMax": 227.78699
         }
       ],
-      "updated": "2026-12-23T07:59:47.134+00:00",
+      "updated": "2027-01-02T11:26:31.322+00:00",
       "weight": null,
       "restingHR": 50,
       "hrv": 48.0,
-      "hrvSDNN": null,
+      "hrvSDNN": 63.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 27000,
+      "sleepSecs": 26970,
       "sleepScore": 79.0,
       "sleepQuality": 3,
       "avgSleepingHR": null,
@@ -11542,7 +11686,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 97.07377,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -11555,9 +11699,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 3829,
+      "steps": 2487,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 12.3,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -11580,15 +11724,15 @@
           "pMax": 227.78699
         }
       ],
-      "updated": "2026-12-23T07:59:47.134+00:00",
+      "updated": "2027-01-02T11:26:31.276+00:00",
       "weight": null,
       "restingHR": 53,
       "hrv": 43.0,
-      "hrvSDNN": null,
+      "hrvSDNN": 49.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 22020,
+      "sleepSecs": 22000,
       "sleepScore": 66.0,
       "sleepQuality": 3,
       "avgSleepingHR": null,
@@ -11598,7 +11742,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 97.4,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -11611,9 +11755,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 6084,
+      "steps": 5068,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 12.2,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -11636,15 +11780,15 @@
           "pMax": 227.78699
         }
       ],
-      "updated": "2026-12-23T07:59:47.134+00:00",
+      "updated": "2027-01-02T11:26:31.229+00:00",
       "weight": null,
       "restingHR": 55,
       "hrv": 54.0,
-      "hrvSDNN": null,
+      "hrvSDNN": 59.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 22200,
+      "sleepSecs": 22174,
       "sleepScore": 67.0,
       "sleepQuality": 3,
       "avgSleepingHR": null,
@@ -11654,7 +11798,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 97.0,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -11667,9 +11811,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 8119,
+      "steps": 7171,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 12.4,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -11692,15 +11836,15 @@
           "pMax": 227.78699
         }
       ],
-      "updated": "2026-12-24T20:20:05.549+00:00",
+      "updated": "2027-01-02T11:26:31.195+00:00",
       "weight": null,
       "restingHR": 50,
       "hrv": 50.0,
-      "hrvSDNN": null,
+      "hrvSDNN": 57.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 21720,
+      "sleepSecs": 21706,
       "sleepScore": 68.0,
       "sleepQuality": 3,
       "avgSleepingHR": null,
@@ -11710,7 +11854,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 96.78125,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -11723,9 +11867,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 8374,
+      "steps": 7249,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 12.3,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -11748,15 +11892,15 @@
           "pMax": 227.78699
         }
       ],
-      "updated": "2026-12-25T21:23:35.247+00:00",
+      "updated": "2027-01-02T11:26:31.153+00:00",
       "weight": null,
-      "restingHR": 53,
+      "restingHR": 57,
       "hrv": 57.0,
-      "hrvSDNN": null,
+      "hrvSDNN": 77.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 19740,
+      "sleepSecs": 19718,
       "sleepScore": 54.0,
       "sleepQuality": 4,
       "avgSleepingHR": null,
@@ -11766,7 +11910,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 96.74699,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -11779,9 +11923,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 3830,
+      "steps": 8667,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 13.4,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -11804,15 +11948,15 @@
           "pMax": 227.78699
         }
       ],
-      "updated": "2026-12-26T08:22:21.184+00:00",
+      "updated": "2027-01-02T11:26:31.122+00:00",
       "weight": null,
       "restingHR": 67,
       "hrv": 32.0,
-      "hrvSDNN": null,
+      "hrvSDNN": 34.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 30840,
+      "sleepSecs": 30806,
       "sleepScore": 72.0,
       "sleepQuality": 3,
       "avgSleepingHR": null,
@@ -11822,7 +11966,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 96.758064,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -11835,9 +11979,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 8579,
+      "steps": 7939,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 16.2,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -11860,15 +12004,15 @@
           "pMax": 227.78699
         }
       ],
-      "updated": "2026-12-28T12:00:05.762+00:00",
+      "updated": "2027-01-02T11:26:31.095+00:00",
       "weight": null,
       "restingHR": 52,
       "hrv": 63.0,
-      "hrvSDNN": null,
+      "hrvSDNN": 73.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 23280,
+      "sleepSecs": 23252,
       "sleepScore": 67.0,
       "sleepQuality": 3,
       "avgSleepingHR": null,
@@ -11878,7 +12022,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 96.68889,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -11891,9 +12035,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 10061,
+      "steps": 9611,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 12.2,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -11916,15 +12060,15 @@
           "pMax": 227.78699
         }
       ],
-      "updated": "2026-12-28T12:00:05.813+00:00",
+      "updated": "2027-01-02T11:26:31.066+00:00",
       "weight": null,
       "restingHR": 50,
       "hrv": 46.0,
-      "hrvSDNN": null,
+      "hrvSDNN": 51.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 28020,
+      "sleepSecs": 27991,
       "sleepScore": 75.0,
       "sleepQuality": 3,
       "avgSleepingHR": null,
@@ -11934,7 +12078,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 97.19802,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -11947,9 +12091,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 5740,
+      "steps": 7738,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 12.6,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -11972,15 +12116,15 @@
           "pMax": 227.78699
         }
       ],
-      "updated": "2026-12-29T19:41:41.028+00:00",
+      "updated": "2027-01-02T11:26:31.039+00:00",
       "weight": null,
       "restingHR": 53,
       "hrv": 43.0,
-      "hrvSDNN": null,
+      "hrvSDNN": 35.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 14160,
+      "sleepSecs": 14143,
       "sleepScore": 48.0,
       "sleepQuality": 4,
       "avgSleepingHR": null,
@@ -11990,7 +12134,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 97.18,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -12003,9 +12147,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 6697,
+      "steps": 6030,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 12.6,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -12028,15 +12172,15 @@
           "pMax": 242.0
         }
       ],
-      "updated": "2026-12-31T11:04:57.498+00:00",
+      "updated": "2027-01-02T11:26:31.002+00:00",
       "weight": null,
-      "restingHR": 53,
+      "restingHR": 68,
       "hrv": 43.0,
-      "hrvSDNN": null,
+      "hrvSDNN": 57.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 21900,
+      "sleepSecs": 21877,
       "sleepScore": 64.0,
       "sleepQuality": 3,
       "avgSleepingHR": null,
@@ -12046,7 +12190,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 96.138885,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -12059,9 +12203,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 3108,
+      "steps": 5553,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 13.4,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -12084,15 +12228,15 @@
           "pMax": 242.0
         }
       ],
-      "updated": "2026-12-31T11:04:57.548+00:00",
+      "updated": "2027-01-02T11:25:46.229+00:00",
       "weight": null,
       "restingHR": 53,
       "hrv": 49.0,
-      "hrvSDNN": null,
+      "hrvSDNN": 67.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 22980,
+      "sleepSecs": 22947,
       "sleepScore": 69.0,
       "sleepQuality": 3,
       "avgSleepingHR": null,
@@ -12102,7 +12246,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 96.791664,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -12115,9 +12259,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 10173,
+      "steps": 9612,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 12.0,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -12140,15 +12284,15 @@
           "pMax": 242.0
         }
       ],
-      "updated": "2027-01-01T11:03:05.196+00:00",
+      "updated": "2027-01-02T11:25:39.523+00:00",
       "weight": null,
       "restingHR": 55,
       "hrv": 56.0,
-      "hrvSDNN": null,
+      "hrvSDNN": 60.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 22920,
+      "sleepSecs": 22894,
       "sleepScore": 60.0,
       "sleepQuality": 3,
       "avgSleepingHR": null,
@@ -12158,7 +12302,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 96.895836,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -12171,9 +12315,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 9009,
+      "steps": 6453,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 12.8,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -12196,15 +12340,15 @@
           "pMax": 242.0
         }
       ],
-      "updated": "2027-01-02T03:01:03.795+00:00",
+      "updated": "2027-01-02T11:24:57.136+00:00",
       "weight": null,
       "restingHR": 63,
       "hrv": null,
-      "hrvSDNN": null,
+      "hrvSDNN": 48.0,
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": 20580,
+      "sleepSecs": 20566,
       "sleepScore": 60.0,
       "sleepQuality": 3,
       "avgSleepingHR": null,
@@ -12214,7 +12358,7 @@
       "mood": null,
       "motivation": null,
       "injury": null,
-      "spO2": null,
+      "spO2": 96.666664,
       "systolic": null,
       "diastolic": null,
       "hydration": null,
@@ -12227,9 +12371,9 @@
       "abdomen": null,
       "vo2max": null,
       "comments": null,
-      "steps": 12379,
+      "steps": 10187,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 12.8,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
@@ -12240,10 +12384,10 @@
     {
       "id": "2027-01-02",
       "ctl": 2.2010577,
-      "atl": 15.760027,
+      "atl": 20.552423,
       "rampRate": 0.15676355,
       "ctlLoad": 0.0,
-      "atlLoad": 0.0,
+      "atlLoad": 36.0,
       "sportInfo": [
         {
           "type": "Ride",
@@ -12252,7 +12396,7 @@
           "pMax": 242.0
         }
       ],
-      "updated": "2027-01-02T03:01:03.861+00:00",
+      "updated": "2027-01-02T11:24:57.193+00:00",
       "weight": null,
       "restingHR": null,
       "hrv": null,
@@ -12260,7 +12404,7 @@
       "menstrualPhase": null,
       "menstrualPhasePredicted": null,
       "kcalConsumed": null,
-      "sleepSecs": null,
+      "sleepSecs": 30751,
       "sleepScore": null,
       "sleepQuality": null,
       "avgSleepingHR": null,
@@ -12285,13 +12429,13 @@
       "comments": null,
       "steps": 5,
       "floorsClimbed": null,
-      "respiration": null,
+      "respiration": 11.9,
       "carbohydrates": null,
       "protein": null,
       "fatTotal": null,
       "locked": null,
-      "tempWeight": false,
-      "tempRestingHR": false
+      "tempWeight": true,
+      "tempRestingHR": true
     }
   ]
 }
